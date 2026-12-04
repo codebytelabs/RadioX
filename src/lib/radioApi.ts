@@ -3,8 +3,7 @@ import type { RadioStation, Country, Language, Tag } from '@/types/station';
 const API_SERVERS = [
   'https://all.api.radio-browser.info',
   'https://de1.api.radio-browser.info',
-  'https://nl1.api.radio-browser.info',
-  'https://at1.api.radio-browser.info',
+  'https://de2.api.radio-browser.info',
 ];
 
 let currentServerIndex = 0;
