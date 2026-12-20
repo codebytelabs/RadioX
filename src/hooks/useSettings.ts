@@ -15,6 +15,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   supporter: false,
   searchProvider: 'youtube-music',
   hideSupportTip: false,
+  language: 'auto',
 };
 
 export function useSettings() {

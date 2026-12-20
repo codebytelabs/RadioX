@@ -33,6 +33,17 @@ const DEFAULTS: SupportState = {
   supporter: false,
 };
 
+export function isSupporterActive(
+  storageSupporter: unknown,
+  settingsSupporter: unknown,
+): boolean {
+  return Boolean(storageSupporter) || Boolean(settingsSupporter);
+}
+
+export function isValidSupporterCode(input: string): boolean {
+  return input.trim().toUpperCase() === SUPPORTER_CODE;
+}
+
 export async function getSupportState(): Promise<SupportState> {
   if (typeof chrome === 'undefined' || !chrome.storage?.local) return { ...DEFAULTS };
   const data = await chrome.storage.local.get([
@@ -43,12 +54,11 @@ export async function getSupportState(): Promise<SupportState> {
     'settings',
   ]);
   const settings = (data.settings || {}) as { supporter?: boolean };
-  const fromSettings = Boolean(settings.supporter);
   return {
     sessionCount: Number(data[KEYS.sessionCount]) || 0,
     listenSeconds: Number(data[KEYS.listenSeconds]) || 0,
     supportPromptState: (data[KEYS.supportPromptState] as SupportPromptState) || 'pending',
-    supporter: Boolean(data[KEYS.supporter]) || fromSettings,
+    supporter: isSupporterActive(data[KEYS.supporter], settings.supporter),
   };
 }
 
@@ -88,3 +98,30 @@ export function shouldShowTipRow(state: SupportState): boolean {
 }
 
 export const FREE_TRACK_LOG_LIMIT = 50;
+export const MAX_TRACK_LOG_BUFFER = 200;
+
+export const CWS_REVIEW_URL = 'https://chromewebstore.google.com/detail/radiox-global-internet-radio/hjdegkfegpcmoaneeoccncofofjegmpn/reviews';
+
+export async function shouldShowReviewPrompt(): Promise<boolean> {
+  if (typeof chrome === 'undefined' || !chrome.storage?.local) return false;
+  const data = await chrome.storage.local.get([
+    KEYS.sessionCount,
+    KEYS.listenSeconds,
+    'rx_reviewPromptState',
+  ]);
+  const sessions = Number(data[KEYS.sessionCount]) || 0;
+  const seconds = Number(data[KEYS.listenSeconds]) || 0;
+  const state = data.rx_reviewPromptState || 'pending';
+  if (state === 'dismissed' || state === 'reviewed') return false;
+  return sessions >= 4 && seconds >= 1200;
+}
+
+export async function dismissReviewPrompt(): Promise<void> {
+  if (typeof chrome === 'undefined' || !chrome.storage?.local) return;
+  await chrome.storage.local.set({ rx_reviewPromptState: 'dismissed' });
+}
+
+export async function markReviewed(): Promise<void> {
+  if (typeof chrome === 'undefined' || !chrome.storage?.local) return;
+  await chrome.storage.local.set({ rx_reviewPromptState: 'reviewed' });
+}

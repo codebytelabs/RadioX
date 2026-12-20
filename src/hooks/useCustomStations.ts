@@ -50,8 +50,25 @@ export function useSleepTimer() {
         setScheduledTime(null);
       }
     };
+    const onStorage = (changes: Record<string, chrome.storage.StorageChange>, area?: string) => {
+      if (area && area !== 'local') return;
+      if (changes.sleepTimer) {
+        const next = changes.sleepTimer.newValue as { stopAt?: number } | undefined;
+        if (next && typeof next.stopAt === 'number' && next.stopAt > Date.now()) {
+          setActive(true);
+          setScheduledTime(next.stopAt);
+        } else {
+          setActive(false);
+          setScheduledTime(null);
+        }
+      }
+    };
     chrome.runtime?.onMessage.addListener(listener);
-    return () => chrome.runtime?.onMessage.removeListener(listener);
+    chrome.storage?.onChanged?.addListener(onStorage);
+    return () => {
+      chrome.runtime?.onMessage.removeListener(listener);
+      chrome.storage?.onChanged?.removeListener(onStorage);
+    };
   }, [refresh]);
 
   const setTimer = async (minutes: number) => {

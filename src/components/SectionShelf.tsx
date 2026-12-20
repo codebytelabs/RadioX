@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { ChevronRight } from 'lucide-react';
+import { useI18n } from '@/hooks/useI18n';
 
 interface SectionShelfProps {
   title: string;
@@ -20,6 +21,7 @@ export function SectionShelf({
   children,
   loading,
 }: SectionShelfProps) {
+  const { t } = useI18n();
   const childCount = Array.isArray(children) ? children.length : children ? 1 : 0;
   const isEmpty = !loading && childCount === 0;
 
@@ -40,7 +42,7 @@ export function SectionShelf({
             onClick={onSeeAll}
             className="flex items-center gap-0.5 text-[10px] font-medium text-[var(--rx-accent)] hover:text-[var(--rx-accent-hover)] flex-shrink-0 ml-2"
           >
-            See all{typeof seeAllCount === 'number' ? ` · ${seeAllCount}` : ''}
+            {t('seeAll', 'See all')}{typeof seeAllCount === 'number' ? ` · ${seeAllCount}` : ''}
             <ChevronRight className="w-3 h-3" />
           </button>
         )}
@@ -56,7 +58,7 @@ export function SectionShelf({
           ))}
         </div>
       ) : isEmpty ? (
-        <p className="px-4 text-[11px] text-[var(--rx-text-faint)]">{emptyMessage || 'Nothing here yet'}</p>
+        <p className="px-4 text-[11px] text-[var(--rx-text-faint)]">{emptyMessage || t('nothingHereYet', 'Nothing here yet')}</p>
       ) : (
         <div className="rx-shelf flex gap-2.5 px-4 overflow-x-auto pb-1 scrollbar-none">
           {children}

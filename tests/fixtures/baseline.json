@@ -1,0 +1,28 @@
+{
+  "recordedAt": "2026-12-20",
+  "gitHead": "bf6ccba",
+  "workingVersion": "2.7.0",
+  "zipCompared": "store-assets/radiox-cws-2.7.0.zip",
+  "nodeVersion": "v22.20.0",
+  "npmVersion": "10.9.3",
+  "eslintBaseline": {
+    "errorFiles": 14,
+    "totalErrors": 23,
+    "files": {
+      "src/components/StationArt.tsx": ["react-hooks/set-state-in-effect"],
+      "src/components/ui/badge.tsx": ["react-refresh/only-export-components"],
+      "src/components/ui/button-group.tsx": ["react-refresh/only-export-components"],
+      "src/components/ui/button.tsx": ["react-refresh/only-export-components"],
+      "src/components/ui/form.tsx": ["react-refresh/only-export-components"],
+      "src/components/ui/navigation-menu.tsx": ["react-refresh/only-export-components"],
+      "src/components/ui/sidebar.tsx": ["react-hooks/purity", "react-refresh/only-export-components"],
+      "src/components/ui/toggle.tsx": ["react-refresh/only-export-components"],
+      "src/hooks/useChromeStorage.ts": ["@typescript-eslint/no-explicit-any", "react-hooks/immutability"],
+      "src/hooks/useCustomStations.ts": ["react-hooks/set-state-in-effect"],
+      "src/hooks/useSettings.ts": ["react-hooks/set-state-in-effect"],
+      "src/hooks/useTrackLog.ts": ["react-hooks/set-state-in-effect"],
+      "src/lib/trackLog.ts": ["no-useless-escape"],
+      "src/sections/CategoryBrowser.tsx": ["react-hooks/set-state-in-effect"]
+    }
+  }
+}

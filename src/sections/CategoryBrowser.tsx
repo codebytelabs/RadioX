@@ -20,6 +20,7 @@ import {
 import type { RadioStation, Country, Language, Tag } from '@/types/station';
 import { Music, MapPin, ArrowLeft, Search, Languages, LayoutGrid } from 'lucide-react';
 import { getGenreVisual } from '@/lib/genreVisuals';
+import { useI18n } from '@/hooks/useI18n';
 
 interface CategoryBrowserProps {
   currentStation: RadioStation | null;
@@ -48,6 +49,7 @@ export function CategoryBrowser({
   onPlay,
   onToggleFavorite,
 }: CategoryBrowserProps) {
+  const { t } = useI18n();
   const [viewMode, setViewMode] = useState<ViewMode>('categories');
   const [selectedGenre, setSelectedGenre] = useState('');
   const [selectedCountry, setSelectedCountry] = useState('');
@@ -149,7 +151,7 @@ export function CategoryBrowser({
   const stationListView = (title: string, icon: React.ReactNode, empty: string) => (
     <div className="h-full flex flex-col min-h-0 overflow-hidden">
       <div className="flex items-center gap-2 px-4 py-2.5 flex-shrink-0">
-        <button type="button" onClick={handleBack} className="p-1.5 rounded-xl hover:bg-[var(--rx-surface-hover)] transition-colors">
+        <button type="button" onClick={handleBack} aria-label={t('backLabel', 'Back')} className="p-1.5 rounded-xl hover:bg-[var(--rx-surface-hover)] transition-colors">
           <ArrowLeft className="w-4 h-4 text-[var(--rx-text-muted)]" />
         </button>
         <div className="flex items-center gap-2 min-w-0">
@@ -207,6 +209,20 @@ export function CategoryBrowser({
     : 'Search genres...';
 
   const categoryTabs: CategoryTab[] = ['collections', 'genres', 'countries', 'languages'];
+  const categoryTabLabels: Record<CategoryTab, string> = {
+    collections: t('browsePlaylists', 'Playlists'),
+    genres: t('browseGenres', 'Genres'),
+    countries: t('browseCountries', 'Countries'),
+    languages: t('browseLanguages', 'Languages'),
+  };
+  const continentLabels: Record<string, string> = {
+    all: t('continentAll', 'All'),
+    eu: t('continentEu', 'Europe'),
+    na: t('continentNa', 'N. America'),
+    sa: t('continentSa', 'LatAm'),
+    as: t('continentAs', 'Asia-Pac'),
+    af: t('continentAf', 'Africa/MENA'),
+  };
 
   return (
     <div className="h-full flex flex-col min-h-0 overflow-hidden">
@@ -224,7 +240,7 @@ export function CategoryBrowser({
               {tab === 'genres' && <Music className="w-3 h-3" />}
               {tab === 'countries' && <MapPin className="w-3 h-3" />}
               {tab === 'languages' && <Languages className="w-3 h-3" />}
-              {tab === 'collections' ? 'Playlists' : tab}
+              {categoryTabLabels[tab]}
             </button>
           ))}
         </div>
@@ -249,7 +265,7 @@ export function CategoryBrowser({
                 onClick={() => setContinent(chip.id)}
                 className="rx-chip"
               >
-                {chip.label}
+                {continentLabels[chip.id] ?? chip.label}
               </button>
             ))}
           </div>

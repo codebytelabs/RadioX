@@ -1,0 +1,356 @@
+{
+  "extName": {
+    "message": "RadioX - 网络收音机与 FM 在线电台"
+  },
+  "extDescription": {
+    "message": "适用于 Chrome 的免费网络收音机。40,000+ 实时在线与 FM 电台，支持后台播放、均衡器和睡眠定时。RadioX 不添加广告。"
+  },
+  "extActionTitle": {
+    "message": "RadioX - 网络收音机"
+  },
+  "cmdTogglePlay": {
+    "message": "播放或暂停电台"
+  },
+  "cmdStopPlayback": {
+    "message": "停止播放"
+  },
+  "cmdSkipNext": {
+    "message": "下一个电台"
+  },
+  "cmdSkipPrev": {
+    "message": "上一个电台"
+  },
+  "headerTagline": {
+    "message": "倾听全球声音"
+  },
+  "openSidePanel": {
+    "message": "在侧边栏打开"
+  },
+  "searchPlaceholder": {
+    "message": "搜索…"
+  },
+  "searchResultsCount": {
+    "message": "“$2”的 $1 条结果"
+  },
+  "searchEmpty": {
+    "message": "未找到“$1”"
+  },
+  "tabHome": {
+    "message": "首页"
+  },
+  "tabBrowse": {
+    "message": "浏览"
+  },
+  "tabSaved": {
+    "message": "收藏"
+  },
+  "tabRecent": {
+    "message": "最近"
+  },
+  "customSection": {
+    "message": "自定义"
+  },
+  "featuredLabel": {
+    "message": "精选"
+  },
+  "worldTopTitle": {
+    "message": "全球热门"
+  },
+  "worldTopSubtitle": {
+    "message": "各地知名电台"
+  },
+  "worldTopEmpty": {
+    "message": "离线状态下无法加载"
+  },
+  "popularNowTitle": {
+    "message": "正在流行"
+  },
+  "popularNowSubtitle": {
+    "message": "实时收听 · 全球去重榜单"
+  },
+  "popularNowEmpty": {
+    "message": "正在加载榜单…"
+  },
+  "trendingTitle": {
+    "message": "飙升榜"
+  },
+  "trendingSubtitle": {
+    "message": "热度上升中"
+  },
+  "collectionsTitle": {
+    "message": "精选合集"
+  },
+  "collectionsSubtitle": {
+    "message": "地区与氛围"
+  },
+  "deepCutsTitle": {
+    "message": "小众佳选"
+  },
+  "deepCutsSubtitle": {
+    "message": "值得发现的精选流媒体"
+  },
+  "publicRadioTitle": {
+    "message": "公共广播"
+  },
+  "publicRadioSubtitle": {
+    "message": "全球公共电台"
+  },
+  "newsTalkTitle": {
+    "message": "新闻与访谈"
+  },
+  "newsTalkSubtitle": {
+    "message": "实时新闻与谈话节目"
+  },
+  "seeAll": {
+    "message": "查看全部"
+  },
+  "nothingHereYet": {
+    "message": "暂无内容"
+  },
+  "backLabel": {
+    "message": "返回"
+  },
+  "browsePlaylists": {
+    "message": "歌单"
+  },
+  "browseGenres": {
+    "message": "流派"
+  },
+  "browseCountries": {
+    "message": "国家/地区"
+  },
+  "browseLanguages": {
+    "message": "语言"
+  },
+  "continentAll": {
+    "message": "全部"
+  },
+  "continentEu": {
+    "message": "欧洲"
+  },
+  "continentNa": {
+    "message": "北美"
+  },
+  "continentSa": {
+    "message": "拉美"
+  },
+  "continentAs": {
+    "message": "亚太"
+  },
+  "continentAf": {
+    "message": "非洲/中东"
+  },
+  "favoritesEmptyTitle": {
+    "message": "暂无收藏"
+  },
+  "favoritesEmptyDesc": {
+    "message": "点击电台旁的爱心即可收藏到这里"
+  },
+  "recentStations": {
+    "message": "电台"
+  },
+  "recentTracks": {
+    "message": "曲目"
+  },
+  "recentEmptyTitle": {
+    "message": "暂无收听记录"
+  },
+  "recentEmptyDesc": {
+    "message": "播放过的电台会显示在此处"
+  },
+  "tracksCount": {
+    "message": "$1 首曲目"
+  },
+  "tracksFreeLimit": {
+    "message": "免费上限"
+  },
+  "tracksClear": {
+    "message": "清空"
+  },
+  "tracksEmpty": {
+    "message": "电台发送歌曲信息后将显示在此处"
+  },
+  "findSong": {
+    "message": "查找歌曲"
+  },
+  "saveTrack": {
+    "message": "收藏曲目"
+  },
+  "unsaveTrack": {
+    "message": "取消收藏"
+  },
+  "playerLive": {
+    "message": "直播"
+  },
+  "playerPlay": {
+    "message": "播放"
+  },
+  "playerPause": {
+    "message": "暂停"
+  },
+  "playerStop": {
+    "message": "停止"
+  },
+  "playerPrevious": {
+    "message": "上一个"
+  },
+  "playerNext": {
+    "message": "下一个"
+  },
+  "playerMute": {
+    "message": "静音"
+  },
+  "playerUnmute": {
+    "message": "取消静音"
+  },
+  "playerFavorite": {
+    "message": "收藏"
+  },
+  "reviewTitle": {
+    "message": "喜欢 RadioX 吗？"
+  },
+  "reviewBody": {
+    "message": "欢迎在 Chrome Web Store 留下评价。"
+  },
+  "reviewCta": {
+    "message": "评价 RadioX"
+  },
+  "dismissLabel": {
+    "message": "关闭"
+  },
+  "settingsTitle": {
+    "message": "设置"
+  },
+  "settingsSleep": {
+    "message": "睡眠定时"
+  },
+  "settingsSleepOff": {
+    "message": "关闭"
+  },
+  "settingsSleepStopsAt": {
+    "message": "$1 停止"
+  },
+  "settingsLanguage": {
+    "message": "语言"
+  },
+  "settingsLanguageAuto": {
+    "message": "自动（浏览器）"
+  },
+  "settingsSupportTitle": {
+    "message": "支持 RadioX"
+  },
+  "settingsSupporterBadge": {
+    "message": "支持者"
+  },
+  "settingsSupportDesc": {
+    "message": "赞助有助于 RadioX 保持免费（RadioX 不添加广告或统计）。支持者可查看并导出最近 200 首曲目。"
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "支持者代码"
+  },
+  "settingsUnlock": {
+    "message": "解锁"
+  },
+  "settingsCodeUnlocked": {
+    "message": "支持者已解锁，感谢支持！"
+  },
+  "settingsCodeInvalid": {
+    "message": "代码无效"
+  },
+  "settingsExportCsv": {
+    "message": "导出曲目记录 CSV"
+  },
+  "recentSupportDesc": {
+    "message": "RadioX 不添加广告。自愿赞助可解锁最近 200 首曲目与 CSV 导出。"
+  },
+  "settingsFindSongDesc": {
+    "message": "点击曲目的链接图标（最近 → 曲目）或播放器中的查找时打开。"
+  },
+  "settingsEqLabel": {
+    "message": "均衡器"
+  },
+  "settingsEqDesc": {
+    "message": "5 段播放均衡器"
+  },
+  "eqFlat": {
+    "message": "平衡"
+  },
+  "eqBass": {
+    "message": "重低音"
+  },
+  "eqTreble": {
+    "message": "高音"
+  },
+  "eqVocal": {
+    "message": "人声"
+  },
+  "eqRock": {
+    "message": "摇滚"
+  },
+  "eqElectronic": {
+    "message": "电子"
+  },
+  "eqAcoustic": {
+    "message": "原声"
+  },
+  "settingsPrefsTitle": {
+    "message": "偏好设置"
+  },
+  "settingsHdOnly": {
+    "message": "仅高清"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "最低 128 kbps"
+  },
+  "settingsNotifications": {
+    "message": "通知"
+  },
+  "settingsNotificationsDesc": {
+    "message": "开始播放电台时提示"
+  },
+  "settingsCompact": {
+    "message": "精简播放器"
+  },
+  "settingsCompactDesc": {
+    "message": "单行紧凑播放栏"
+  },
+  "settingsCustomStation": {
+    "message": "自定义电台"
+  },
+  "settingsAddStreamUrl": {
+    "message": "添加流地址"
+  },
+  "settingsFavoritesBackup": {
+    "message": "收藏备份"
+  },
+  "settingsExport": {
+    "message": "导出"
+  },
+  "settingsImport": {
+    "message": "导入"
+  },
+  "settingsShortcutsHint": {
+    "message": "空格 · 播放/暂停 · ← → · 切台"
+  },
+  "addStationTitle": {
+    "message": "添加自定义电台"
+  },
+  "addStationDesc": {
+    "message": "输入直播流或播放列表地址（.m3u / .pls）"
+  },
+  "addStationNamePlaceholder": {
+    "message": "电台名称"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "流地址（https://...）"
+  },
+  "addStationErrRequired": {
+    "message": "请填写名称和流地址"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "请输入有效地址（https://...）"
+  },
+  "addStationSavePlay": {
+    "message": "保存并播放"
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "extName": {
+    "message": "RadioX — Интернет-радио и FM онлайн"
+  },
+  "extDescription": {
+    "message": "Бесплатное интернет-радио для Chrome. 40 000+ онлайн и FM станций. Фон, эквалайзер, таймер сна. RadioX не добавляет рекламу."
+  },
+  "extActionTitle": {
+    "message": "RadioX — Интернет-радио"
+  },
+  "cmdTogglePlay": {
+    "message": "Воспроизвести или пауза"
+  },
+  "cmdStopPlayback": {
+    "message": "Остановить"
+  },
+  "cmdSkipNext": {
+    "message": "Следующая станция"
+  },
+  "cmdSkipPrev": {
+    "message": "Предыдущая станция"
+  },
+  "headerTagline": {
+    "message": "Радио со всего мира"
+  },
+  "openSidePanel": {
+    "message": "Открыть в боковой панели"
+  },
+  "searchPlaceholder": {
+    "message": "Поиск…"
+  },
+  "searchResultsCount": {
+    "message": "$1 результатов для «$2»"
+  },
+  "searchEmpty": {
+    "message": "Ничего не найдено для «$1»"
+  },
+  "tabHome": {
+    "message": "Главная"
+  },
+  "tabBrowse": {
+    "message": "Обзор"
+  },
+  "tabSaved": {
+    "message": "Избранное"
+  },
+  "tabRecent": {
+    "message": "Недавние"
+  },
+  "customSection": {
+    "message": "Свои"
+  },
+  "featuredLabel": {
+    "message": "Выбор"
+  },
+  "worldTopTitle": {
+    "message": "Топ мира"
+  },
+  "worldTopSubtitle": {
+    "message": "Известные станции из всех регионов"
+  },
+  "worldTopEmpty": {
+    "message": "Топ мира недоступен офлайн"
+  },
+  "popularNowTitle": {
+    "message": "Популярное"
+  },
+  "popularNowSubtitle": {
+    "message": "Прямой эфир · без дублей"
+  },
+  "popularNowEmpty": {
+    "message": "Загрузка чартов…"
+  },
+  "trendingTitle": {
+    "message": "В тренде"
+  },
+  "trendingSubtitle": {
+    "message": "Набирают популярность"
+  },
+  "collectionsTitle": {
+    "message": "Подборки"
+  },
+  "collectionsSubtitle": {
+    "message": "Регионы и настроение"
+  },
+  "deepCutsTitle": {
+    "message": "Находки"
+  },
+  "deepCutsSubtitle": {
+    "message": "Отобранные потоки для открытий"
+  },
+  "publicRadioTitle": {
+    "message": "Общественное"
+  },
+  "publicRadioSubtitle": {
+    "message": "Общественные вещатели мира"
+  },
+  "newsTalkTitle": {
+    "message": "Новости и ток"
+  },
+  "newsTalkSubtitle": {
+    "message": "Новости и разговорные шоу"
+  },
+  "seeAll": {
+    "message": "Все"
+  },
+  "nothingHereYet": {
+    "message": "Здесь пока пусто"
+  },
+  "backLabel": {
+    "message": "Назад"
+  },
+  "browsePlaylists": {
+    "message": "Плейлисты"
+  },
+  "browseGenres": {
+    "message": "Жанры"
+  },
+  "browseCountries": {
+    "message": "Страны"
+  },
+  "browseLanguages": {
+    "message": "Языки"
+  },
+  "continentAll": {
+    "message": "Все"
+  },
+  "continentEu": {
+    "message": "Европа"
+  },
+  "continentNa": {
+    "message": "Сев. Америка"
+  },
+  "continentSa": {
+    "message": "Лат. Америка"
+  },
+  "continentAs": {
+    "message": "Азия-Океан."
+  },
+  "continentAf": {
+    "message": "Африка/БВ"
+  },
+  "favoritesEmptyTitle": {
+    "message": "Пока нет избранного"
+  },
+  "favoritesEmptyDesc": {
+    "message": "Нажмите на сердечко у станции, чтобы сохранить её"
+  },
+  "recentStations": {
+    "message": "Станции"
+  },
+  "recentTracks": {
+    "message": "Треки"
+  },
+  "recentEmptyTitle": {
+    "message": "Нет недавних станций"
+  },
+  "recentEmptyDesc": {
+    "message": "Прослушанные станции появятся здесь"
+  },
+  "tracksCount": {
+    "message": "Треков: $1"
+  },
+  "tracksFreeLimit": {
+    "message": "лимит"
+  },
+  "tracksClear": {
+    "message": "Очистить"
+  },
+  "tracksEmpty": {
+    "message": "Треки появятся, если станция передаёт названия"
+  },
+  "findSong": {
+    "message": "Найти трек"
+  },
+  "saveTrack": {
+    "message": "Сохранить"
+  },
+  "unsaveTrack": {
+    "message": "Убрать"
+  },
+  "playerLive": {
+    "message": "LIVE"
+  },
+  "playerPlay": {
+    "message": "Играть"
+  },
+  "playerPause": {
+    "message": "Пауза"
+  },
+  "playerStop": {
+    "message": "Стоп"
+  },
+  "playerPrevious": {
+    "message": "Назад"
+  },
+  "playerNext": {
+    "message": "Далее"
+  },
+  "playerMute": {
+    "message": "Без звука"
+  },
+  "playerUnmute": {
+    "message": "Вкл. звук"
+  },
+  "playerFavorite": {
+    "message": "Избранное"
+  },
+  "reviewTitle": {
+    "message": "Нравится RadioX?"
+  },
+  "reviewBody": {
+    "message": "Оставьте отзыв в Chrome Web Store (по желанию)."
+  },
+  "reviewCta": {
+    "message": "Оценить RadioX"
+  },
+  "dismissLabel": {
+    "message": "Скрыть"
+  },
+  "settingsTitle": {
+    "message": "Настройки"
+  },
+  "settingsSleep": {
+    "message": "Таймер сна"
+  },
+  "settingsSleepOff": {
+    "message": "Выкл."
+  },
+  "settingsSleepStopsAt": {
+    "message": "Стоп $1"
+  },
+  "settingsLanguage": {
+    "message": "Язык"
+  },
+  "settingsLanguageAuto": {
+    "message": "Авто (браузер)"
+  },
+  "settingsSupportTitle": {
+    "message": "Поддержать RadioX"
+  },
+  "settingsSupporterBadge": {
+    "message": "Сторонник"
+  },
+  "settingsSupportDesc": {
+    "message": "Донаты помогают сохранять RadioX бесплатным (RadioX не добавляет рекламу и аналитику). Сторонникам доступно до 200 недавних треков и экспорт."
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "Код сторонника"
+  },
+  "settingsUnlock": {
+    "message": "Открыть"
+  },
+  "settingsCodeUnlocked": {
+    "message": "Доступ открыт — спасибо!"
+  },
+  "settingsCodeInvalid": {
+    "message": "Код не распознан"
+  },
+  "settingsExportCsv": {
+    "message": "Экспорт треков в CSV"
+  },
+  "recentSupportDesc": {
+    "message": "RadioX не добавляет рекламу. Донат открывает до 200 недавних треков и экспорт CSV."
+  },
+  "settingsFindSongDesc": {
+    "message": "Открывается по значку ссылки у трека (Недавние → Треки) или кнопке Найти в плеере."
+  },
+  "settingsEqLabel": {
+    "message": "Эквалайзер"
+  },
+  "settingsEqDesc": {
+    "message": "5-полосный EQ при воспроизведении"
+  },
+  "eqFlat": {
+    "message": "Ровно"
+  },
+  "eqBass": {
+    "message": "Бас"
+  },
+  "eqTreble": {
+    "message": "Верха"
+  },
+  "eqVocal": {
+    "message": "Вокал"
+  },
+  "eqRock": {
+    "message": "Рок"
+  },
+  "eqElectronic": {
+    "message": "Электро"
+  },
+  "eqAcoustic": {
+    "message": "Акустика"
+  },
+  "settingsPrefsTitle": {
+    "message": "Параметры"
+  },
+  "settingsHdOnly": {
+    "message": "Только HD"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "От 128 кбит/с"
+  },
+  "settingsNotifications": {
+    "message": "Уведомления"
+  },
+  "settingsNotificationsDesc": {
+    "message": "При запуске станции"
+  },
+  "settingsCompact": {
+    "message": "Компактный плеер"
+  },
+  "settingsCompactDesc": {
+    "message": "Узкая панель в одну строку"
+  },
+  "settingsCustomStation": {
+    "message": "Своя станция"
+  },
+  "settingsAddStreamUrl": {
+    "message": "Добавить URL потока"
+  },
+  "settingsFavoritesBackup": {
+    "message": "Бэкап избранного"
+  },
+  "settingsExport": {
+    "message": "Экспорт"
+  },
+  "settingsImport": {
+    "message": "Импорт"
+  },
+  "settingsShortcutsHint": {
+    "message": "Пробел · пуск/пауза · ← → · далее"
+  },
+  "addStationTitle": {
+    "message": "Добавить станцию"
+  },
+  "addStationDesc": {
+    "message": "Введите прямой URL потока или плейлиста (.m3u / .pls)"
+  },
+  "addStationNamePlaceholder": {
+    "message": "Название станции"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "URL потока (https://...)"
+  },
+  "addStationErrRequired": {
+    "message": "Нужны название и URL потока"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "Введите корректный URL (https://...)"
+  },
+  "addStationSavePlay": {
+    "message": "Сохранить и играть"
+  }
+}

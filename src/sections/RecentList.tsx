@@ -5,9 +5,11 @@ import { EmptyState } from '@/components/EmptyState';
 import { TrackLogList } from '@/components/TrackLogList';
 import { useTrackLog } from '@/hooks/useTrackLog';
 import { useSettings } from '@/hooks/useSettings';
+import { useI18n } from '@/hooks/useI18n';
 import {
   shouldShowTipRow,
   getSupportState,
+  isSupporterActive,
   dismissSupportPrompt,
   SUPPORT_TIP_URL,
   type SupportState,
@@ -40,9 +42,10 @@ export function RecentList({
 }: RecentListProps) {
   const [segment, setSegment] = useState<'stations' | 'tracks'>(initialSegment);
   const { settings, updateSettings } = useSettings();
-  const supporter = Boolean(settings.supporter);
-  const trackLog = useTrackLog(supporter);
+  const { t } = useI18n();
   const [support, setSupport] = useState<SupportState | null>(null);
+  const supporter = isSupporterActive(support?.supporter, settings.supporter);
+  const trackLog = useTrackLog(supporter);
 
   useEffect(() => {
     setSegment(initialSegment);
@@ -59,9 +62,11 @@ export function RecentList({
 
   const showTip =
     support &&
+    !supporter &&
     !settings.hideSupportTip &&
     shouldShowTipRow({
       ...support,
+      supporter,
       supportPromptState: settings.hideSupportTip ? 'dismissed' : support.supportPromptState,
     });
 
@@ -75,7 +80,7 @@ export function RecentList({
           className="rx-chip"
         >
           <Clock className="w-3 h-3" />
-          Stations
+          {t('recentStations', 'Stations')}
         </button>
         <button
           type="button"
@@ -84,7 +89,7 @@ export function RecentList({
           className="rx-chip"
         >
           <Heart className="w-3 h-3" />
-          Tracks
+          {t('recentTracks', 'Tracks')}
         </button>
       </div>
 
@@ -94,9 +99,9 @@ export function RecentList({
           style={{ background: 'var(--rx-surface)', border: '1px solid var(--rx-border)' }}
         >
           <div className="min-w-0 flex-1">
-            <p className="text-[11px] font-medium text-[var(--rx-text)]">Support RadioX</p>
+            <p className="text-[11px] font-medium text-[var(--rx-text)]">{t('settingsSupportTitle', 'Support RadioX')}</p>
             <p className="text-[10px] text-[var(--rx-text-faint)] mt-0.5 leading-snug">
-              Tips keep the extension ad-free. Unlock unlimited track history.
+              {t('recentSupportDesc', 'RadioX adds no ads. Optional tips unlock up to 200 recent tracks + CSV export.')}
             </p>
             <a
               href={SUPPORT_TIP_URL}
@@ -110,7 +115,7 @@ export function RecentList({
           </div>
           <button
             type="button"
-            aria-label="Dismiss"
+            aria-label={t('dismissLabel', 'Dismiss')}
             className="p-1 text-[var(--rx-text-faint)] hover:text-[var(--rx-text-muted)]"
             onClick={async () => {
               await dismissSupportPrompt();
@@ -127,8 +132,8 @@ export function RecentList({
         recent.length === 0 ? (
           <EmptyState
             icon={Clock}
-            title="No recent stations"
-            description="Stations you play show up here for quick access"
+            title={t('recentEmptyTitle', 'No recent stations')}
+            description={t('recentEmptyDesc', 'Stations you play show up here for quick access')}
           />
         ) : (
           <StationList

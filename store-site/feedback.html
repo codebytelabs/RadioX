@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RadioX — Feedback & Help</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --emerald: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.15) 0%, transparent 60%),
+        linear-gradient(135deg, #070a10 0%, #0d1624 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .card {
+      max-width: 540px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+    .opt {
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.2s ease;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .opt:hover {
+      background: rgba(16, 185, 129, 0.1);
+      border-color: rgba(16, 185, 129, 0.4);
+    }
+    .btn {
+      display: inline-block;
+      background: var(--emerald);
+      color: #042f2e;
+      font-weight: 700;
+      padding: 12px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 14px;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { background: #34d399; }
+    .note {
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .note a { color: #34d399; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="/icon128.png" alt="RadioX" class="logo">
+    <h1>Optional Feedback</h1>
+    <p>Feedback is completely optional. RadioX does not automatically collect responses or send this form to a server.</p>
+
+    <div class="options" id="poll">
+      <label class="opt"><input type="radio" name="reason" value="A station failed to play or kept buffering"> A station failed to play or kept buffering</label>
+      <label class="opt"><input type="radio" name="reason" value="Couldn't find the station I wanted"> Couldn't find the station I wanted</label>
+      <label class="opt"><input type="radio" name="reason" value="Audio didn't play in background"> Audio didn't play in background</label>
+      <label class="opt"><input type="radio" name="reason" value="Extension was confusing to use"> Extension was confusing to use</label>
+      <label class="opt"><input type="radio" name="reason" value="Just testing / cleaning my browser extensions"> Just testing / cleaning my browser extensions</label>
+    </div>
+
+    <button class="btn" type="button" onclick="openFeedbackEmail()">Draft Optional Email</button>
+    <p class="note">
+      Clicking the button opens your local email app addressed to
+      <a href="mailto:codebyte.devs@gmail.com">codebyte.devs@gmail.com</a> — nothing is submitted until you send it.
+      You can also message <a href="https://x.com/codebytelabs" target="_blank" rel="noopener noreferrer">@codebytelabs on X</a>.
+    </p>
+  </div>
+
+  <script>
+    function openFeedbackEmail() {
+      const selected = document.querySelector('input[name="reason"]:checked');
+      const reason = selected ? selected.value : 'General feedback';
+      const subject = encodeURIComponent('RadioX feedback');
+      const body = encodeURIComponent('Reason: ' + reason + '\n\nOptional details:\n');
+      window.location.href = 'mailto:codebyte.devs@gmail.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+</body>
+</html>

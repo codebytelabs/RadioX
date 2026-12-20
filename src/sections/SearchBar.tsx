@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Search, X } from 'lucide-react';
+import { useI18n } from '@/hooks/useI18n';
 
 interface SearchBarProps {
   onSearch: (query: string) => void;
@@ -7,6 +8,7 @@ interface SearchBarProps {
 }
 
 export function SearchBar({ onSearch, isSearching }: SearchBarProps) {
+  const { t } = useI18n();
   const [query, setQuery] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
   const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -26,7 +28,7 @@ export function SearchBar({ onSearch, isSearching }: SearchBarProps) {
         <input
           ref={inputRef}
           type="text"
-          placeholder="Search…"
+          placeholder={t('searchPlaceholder', 'Search…')}
           value={query}
           onChange={(e) => handleInputChange(e.target.value)}
           className="rx-input w-full pl-8 pr-8"

@@ -1,0 +1,356 @@
+{
+  "extName": {
+    "message": "RadioX - Radio Online, Internet y FM"
+  },
+  "extDescription": {
+    "message": "Radio online gratis para Chrome. 40.000+ emisoras en vivo y FM. Segundo plano, EQ y temporizador. RadioX no añade anuncios."
+  },
+  "extActionTitle": {
+    "message": "RadioX - Radio por Internet"
+  },
+  "cmdTogglePlay": {
+    "message": "Reproducir o pausar radio"
+  },
+  "cmdStopPlayback": {
+    "message": "Detener reproducción"
+  },
+  "cmdSkipNext": {
+    "message": "Siguiente emisora"
+  },
+  "cmdSkipPrev": {
+    "message": "Emisora anterior"
+  },
+  "headerTagline": {
+    "message": "Escucha el mundo"
+  },
+  "openSidePanel": {
+    "message": "Abrir en panel lateral"
+  },
+  "searchPlaceholder": {
+    "message": "Buscar…"
+  },
+  "searchResultsCount": {
+    "message": "$1 resultados para \"$2\""
+  },
+  "searchEmpty": {
+    "message": "Sin resultados para \"$1\""
+  },
+  "tabHome": {
+    "message": "Inicio"
+  },
+  "tabBrowse": {
+    "message": "Explorar"
+  },
+  "tabSaved": {
+    "message": "Guardado"
+  },
+  "tabRecent": {
+    "message": "Reciente"
+  },
+  "customSection": {
+    "message": "Personalizado"
+  },
+  "featuredLabel": {
+    "message": "Destacado"
+  },
+  "worldTopTitle": {
+    "message": "Top Mundial"
+  },
+  "worldTopSubtitle": {
+    "message": "Emisoras destacadas de cada región"
+  },
+  "worldTopEmpty": {
+    "message": "Top Mundial no disponible sin conexión"
+  },
+  "popularNowTitle": {
+    "message": "Populares ahora"
+  },
+  "popularNowSubtitle": {
+    "message": "En vivo · sin marcas duplicadas"
+  },
+  "popularNowEmpty": {
+    "message": "Cargando rankings…"
+  },
+  "trendingTitle": {
+    "message": "Tendencias"
+  },
+  "trendingSubtitle": {
+    "message": "En alza ahora mismo"
+  },
+  "collectionsTitle": {
+    "message": "Colecciones"
+  },
+  "collectionsSubtitle": {
+    "message": "Regiones y ambientes"
+  },
+  "deepCutsTitle": {
+    "message": "Joyas ocultas"
+  },
+  "deepCutsSubtitle": {
+    "message": "Emisoras seleccionadas para descubrir"
+  },
+  "publicRadioTitle": {
+    "message": "Radio pública"
+  },
+  "publicRadioSubtitle": {
+    "message": "Emisoras públicas del mundo"
+  },
+  "newsTalkTitle": {
+    "message": "Noticias y voz"
+  },
+  "newsTalkSubtitle": {
+    "message": "Noticias en vivo y debate"
+  },
+  "seeAll": {
+    "message": "Ver todo"
+  },
+  "nothingHereYet": {
+    "message": "Nada aquí todavía"
+  },
+  "backLabel": {
+    "message": "Volver"
+  },
+  "browsePlaylists": {
+    "message": "Listas"
+  },
+  "browseGenres": {
+    "message": "Géneros"
+  },
+  "browseCountries": {
+    "message": "Países"
+  },
+  "browseLanguages": {
+    "message": "Idiomas"
+  },
+  "continentAll": {
+    "message": "Todo"
+  },
+  "continentEu": {
+    "message": "Europa"
+  },
+  "continentNa": {
+    "message": "Norteam."
+  },
+  "continentSa": {
+    "message": "LatAm"
+  },
+  "continentAs": {
+    "message": "Asia-Pac."
+  },
+  "continentAf": {
+    "message": "África/OM"
+  },
+  "favoritesEmptyTitle": {
+    "message": "Aún no hay favoritos"
+  },
+  "favoritesEmptyDesc": {
+    "message": "Toca el corazón en cualquier emisora para guardarla"
+  },
+  "recentStations": {
+    "message": "Emisoras"
+  },
+  "recentTracks": {
+    "message": "Pistas"
+  },
+  "recentEmptyTitle": {
+    "message": "Sin emisoras recientes"
+  },
+  "recentEmptyDesc": {
+    "message": "Las emisoras que escuches aparecerán aquí"
+  },
+  "tracksCount": {
+    "message": "$1 pistas"
+  },
+  "tracksFreeLimit": {
+    "message": "límite gratis"
+  },
+  "tracksClear": {
+    "message": "Borrar"
+  },
+  "tracksEmpty": {
+    "message": "Las pistas aparecen cuando la emisora envía metadatos"
+  },
+  "findSong": {
+    "message": "Buscar canción"
+  },
+  "saveTrack": {
+    "message": "Guardar pista"
+  },
+  "unsaveTrack": {
+    "message": "Quitar pista"
+  },
+  "playerLive": {
+    "message": "EN VIVO"
+  },
+  "playerPlay": {
+    "message": "Reproducir"
+  },
+  "playerPause": {
+    "message": "Pausar"
+  },
+  "playerStop": {
+    "message": "Detener"
+  },
+  "playerPrevious": {
+    "message": "Anterior"
+  },
+  "playerNext": {
+    "message": "Siguiente"
+  },
+  "playerMute": {
+    "message": "Silenciar"
+  },
+  "playerUnmute": {
+    "message": "Activar audio"
+  },
+  "playerFavorite": {
+    "message": "Favorito"
+  },
+  "reviewTitle": {
+    "message": "¿Te gusta RadioX?"
+  },
+  "reviewBody": {
+    "message": "Deja una reseña opcional en Chrome Web Store."
+  },
+  "reviewCta": {
+    "message": "Valorar RadioX"
+  },
+  "dismissLabel": {
+    "message": "Cerrar"
+  },
+  "settingsTitle": {
+    "message": "Ajustes"
+  },
+  "settingsSleep": {
+    "message": "Apagado"
+  },
+  "settingsSleepOff": {
+    "message": "Desact."
+  },
+  "settingsSleepStopsAt": {
+    "message": "Para $1"
+  },
+  "settingsLanguage": {
+    "message": "Idioma"
+  },
+  "settingsLanguageAuto": {
+    "message": "Auto (Navegador)"
+  },
+  "settingsSupportTitle": {
+    "message": "Apoya RadioX"
+  },
+  "settingsSupporterBadge": {
+    "message": "Colaborador"
+  },
+  "settingsSupportDesc": {
+    "message": "Las propinas ayudan a mantener RadioX gratis (sin anuncios ni analítica propios). Los colaboradores ven y exportan hasta 200 pistas recientes."
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "Código de colaborador"
+  },
+  "settingsUnlock": {
+    "message": "Activar"
+  },
+  "settingsCodeUnlocked": {
+    "message": "Activado — ¡muchas gracias!"
+  },
+  "settingsCodeInvalid": {
+    "message": "Código no reconocido"
+  },
+  "settingsExportCsv": {
+    "message": "Exportar historial CSV"
+  },
+  "recentSupportDesc": {
+    "message": "RadioX no añade anuncios. Propinas opcionales desbloquean hasta 200 pistas recientes y exportación CSV."
+  },
+  "settingsFindSongDesc": {
+    "message": "Se abre al tocar el enlace en una pista (Reciente → Pistas) o Buscar en el reproductor."
+  },
+  "settingsEqLabel": {
+    "message": "Ecualizador"
+  },
+  "settingsEqDesc": {
+    "message": "EQ de 5 bandas"
+  },
+  "eqFlat": {
+    "message": "Plano"
+  },
+  "eqBass": {
+    "message": "Graves"
+  },
+  "eqTreble": {
+    "message": "Agudos"
+  },
+  "eqVocal": {
+    "message": "Vocal"
+  },
+  "eqRock": {
+    "message": "Rock"
+  },
+  "eqElectronic": {
+    "message": "Electrónica"
+  },
+  "eqAcoustic": {
+    "message": "Acústico"
+  },
+  "settingsPrefsTitle": {
+    "message": "Preferencias"
+  },
+  "settingsHdOnly": {
+    "message": "Solo HD"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "Mínimo 128 kbps"
+  },
+  "settingsNotifications": {
+    "message": "Notificaciones"
+  },
+  "settingsNotificationsDesc": {
+    "message": "Al iniciar una emisora"
+  },
+  "settingsCompact": {
+    "message": "Modo compacto"
+  },
+  "settingsCompactDesc": {
+    "message": "Barra en una sola fila"
+  },
+  "settingsCustomStation": {
+    "message": "Emisora propia"
+  },
+  "settingsAddStreamUrl": {
+    "message": "Añadir URL de stream"
+  },
+  "settingsFavoritesBackup": {
+    "message": "Copia de favoritos"
+  },
+  "settingsExport": {
+    "message": "Exportar"
+  },
+  "settingsImport": {
+    "message": "Importar"
+  },
+  "settingsShortcutsHint": {
+    "message": "Espacio · play/pausa · ← → · cambiar"
+  },
+  "addStationTitle": {
+    "message": "Añadir emisora propia"
+  },
+  "addStationDesc": {
+    "message": "Introduce una URL directa o lista (.m3u / .pls)"
+  },
+  "addStationNamePlaceholder": {
+    "message": "Nombre de la emisora"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "URL del stream (https://...)"
+  },
+  "addStationErrRequired": {
+    "message": "El nombre y la URL son obligatorios"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "Introduce una URL válida (https://...)"
+  },
+  "addStationSavePlay": {
+    "message": "Guardar y oír"
+  }
+}

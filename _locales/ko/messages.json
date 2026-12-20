@@ -1,0 +1,356 @@
+{
+  "extName": {
+    "message": "RadioX - 인터넷 라디오 & FM 플레이어"
+  },
+  "extDescription": {
+    "message": "Chrome용 무료 인터넷 라디오. 40,000개 이상의 실시간 온라인 및 FM 방송. 백그라운드 재생, EQ, 취침 타이머. RadioX는 광고를 추가하지 않습니다."
+  },
+  "extActionTitle": {
+    "message": "RadioX - 인터넷 라디오"
+  },
+  "cmdTogglePlay": {
+    "message": "라디오 재생 또는 일시정지"
+  },
+  "cmdStopPlayback": {
+    "message": "재생 정지"
+  },
+  "cmdSkipNext": {
+    "message": "다음 방송"
+  },
+  "cmdSkipPrev": {
+    "message": "이전 방송"
+  },
+  "headerTagline": {
+    "message": "전 세계 라디오"
+  },
+  "openSidePanel": {
+    "message": "측면 패널에서 열기"
+  },
+  "searchPlaceholder": {
+    "message": "검색…"
+  },
+  "searchResultsCount": {
+    "message": "\"$2\" 검색 결과 $1개"
+  },
+  "searchEmpty": {
+    "message": "\"$1\" 검색 결과가 없습니다"
+  },
+  "tabHome": {
+    "message": "홈"
+  },
+  "tabBrowse": {
+    "message": "탐색"
+  },
+  "tabSaved": {
+    "message": "저장됨"
+  },
+  "tabRecent": {
+    "message": "최근"
+  },
+  "customSection": {
+    "message": "사용자 지정"
+  },
+  "featuredLabel": {
+    "message": "추천"
+  },
+  "worldTopTitle": {
+    "message": "글로벌 인기"
+  },
+  "worldTopSubtitle": {
+    "message": "전 세계 대표 방송국"
+  },
+  "worldTopEmpty": {
+    "message": "오프라인에서는 이용할 수 없습니다"
+  },
+  "popularNowTitle": {
+    "message": "지금 인기"
+  },
+  "popularNowSubtitle": {
+    "message": "실시간 청취 · 중복 제외 차트"
+  },
+  "popularNowEmpty": {
+    "message": "차트 불러오는 중…"
+  },
+  "trendingTitle": {
+    "message": "급상승"
+  },
+  "trendingSubtitle": {
+    "message": "지금 뜨는 방송"
+  },
+  "collectionsTitle": {
+    "message": "컬렉션"
+  },
+  "collectionsSubtitle": {
+    "message": "지역 및 분위기별"
+  },
+  "deepCutsTitle": {
+    "message": "숨은 명곡"
+  },
+  "deepCutsSubtitle": {
+    "message": "직접 엄선한 추천 채널"
+  },
+  "publicRadioTitle": {
+    "message": "공영 라디오"
+  },
+  "publicRadioSubtitle": {
+    "message": "전 세계 공영 방송"
+  },
+  "newsTalkTitle": {
+    "message": "뉴스 · 토크"
+  },
+  "newsTalkSubtitle": {
+    "message": "실시간 뉴스 및 시사 방송"
+  },
+  "seeAll": {
+    "message": "전체 보기"
+  },
+  "nothingHereYet": {
+    "message": "아직 항목이 없습니다"
+  },
+  "backLabel": {
+    "message": "뒤로"
+  },
+  "browsePlaylists": {
+    "message": "플레이리스트"
+  },
+  "browseGenres": {
+    "message": "장르"
+  },
+  "browseCountries": {
+    "message": "국가"
+  },
+  "browseLanguages": {
+    "message": "언어"
+  },
+  "continentAll": {
+    "message": "전체"
+  },
+  "continentEu": {
+    "message": "유럽"
+  },
+  "continentNa": {
+    "message": "북미"
+  },
+  "continentSa": {
+    "message": "중남미"
+  },
+  "continentAs": {
+    "message": "아시아·태평양"
+  },
+  "continentAf": {
+    "message": "아프리카·중동"
+  },
+  "favoritesEmptyTitle": {
+    "message": "저장된 즐겨찾기가 없습니다"
+  },
+  "favoritesEmptyDesc": {
+    "message": "방송국의 하트를 눌러 여기에 저장하세요"
+  },
+  "recentStations": {
+    "message": "방송국"
+  },
+  "recentTracks": {
+    "message": "트랙"
+  },
+  "recentEmptyTitle": {
+    "message": "최근 들은 방송이 없습니다"
+  },
+  "recentEmptyDesc": {
+    "message": "재생한 방송국이 여기에 표시됩니다"
+  },
+  "tracksCount": {
+    "message": "$1곡"
+  },
+  "tracksFreeLimit": {
+    "message": "무료 한도"
+  },
+  "tracksClear": {
+    "message": "지우기"
+  },
+  "tracksEmpty": {
+    "message": "방송국이 곡 정보를 보내면 여기에 표시됩니다"
+  },
+  "findSong": {
+    "message": "곡 찾기"
+  },
+  "saveTrack": {
+    "message": "트랙 저장"
+  },
+  "unsaveTrack": {
+    "message": "저장 해제"
+  },
+  "playerLive": {
+    "message": "LIVE"
+  },
+  "playerPlay": {
+    "message": "재생"
+  },
+  "playerPause": {
+    "message": "일시정지"
+  },
+  "playerStop": {
+    "message": "정지"
+  },
+  "playerPrevious": {
+    "message": "이전"
+  },
+  "playerNext": {
+    "message": "다음"
+  },
+  "playerMute": {
+    "message": "음소거"
+  },
+  "playerUnmute": {
+    "message": "음소거 해제"
+  },
+  "playerFavorite": {
+    "message": "즐겨찾기"
+  },
+  "reviewTitle": {
+    "message": "RadioX가 마음에 드시나요?"
+  },
+  "reviewBody": {
+    "message": "Chrome Web Store에 리뷰를 남겨주세요."
+  },
+  "reviewCta": {
+    "message": "리뷰 작성"
+  },
+  "dismissLabel": {
+    "message": "닫기"
+  },
+  "settingsTitle": {
+    "message": "설정"
+  },
+  "settingsSleep": {
+    "message": "취침 타이머"
+  },
+  "settingsSleepOff": {
+    "message": "꺼짐"
+  },
+  "settingsSleepStopsAt": {
+    "message": "$1 종료"
+  },
+  "settingsLanguage": {
+    "message": "언어"
+  },
+  "settingsLanguageAuto": {
+    "message": "자동 (브라우저)"
+  },
+  "settingsSupportTitle": {
+    "message": "RadioX 후원"
+  },
+  "settingsSupporterBadge": {
+    "message": "후원자"
+  },
+  "settingsSupportDesc": {
+    "message": "후원은 RadioX를 무료로 유지하는 데 도움이 됩니다 (RadioX는 광고나 분석 도구를 추가하지 않습니다). 후원자는 최근 트랙 최대 200곡을 확인하고 내보낼 수 있습니다."
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "후원자 코드"
+  },
+  "settingsUnlock": {
+    "message": "해제"
+  },
+  "settingsCodeUnlocked": {
+    "message": "후원자 기능이 해제되었습니다. 감사합니다!"
+  },
+  "settingsCodeInvalid": {
+    "message": "유효하지 않은 코드입니다"
+  },
+  "settingsExportCsv": {
+    "message": "트랙 기록 CSV 내보내기"
+  },
+  "recentSupportDesc": {
+    "message": "RadioX는 광고를 추가하지 않습니다. 후원을 통해 최근 트랙 최대 200곡과 CSV 내보내기를 이용할 수 있습니다."
+  },
+  "settingsFindSongDesc": {
+    "message": "트랙의 링크 아이콘(최근 → 트랙)이나 플레이어의 찾기를 누를 때 열립니다."
+  },
+  "settingsEqLabel": {
+    "message": "이퀄라이저"
+  },
+  "settingsEqDesc": {
+    "message": "5밴드 EQ 적용"
+  },
+  "eqFlat": {
+    "message": "기본"
+  },
+  "eqBass": {
+    "message": "저음 강조"
+  },
+  "eqTreble": {
+    "message": "고음 강조"
+  },
+  "eqVocal": {
+    "message": "보컬"
+  },
+  "eqRock": {
+    "message": "록"
+  },
+  "eqElectronic": {
+    "message": "일렉트로닉"
+  },
+  "eqAcoustic": {
+    "message": "어쿠스틱"
+  },
+  "settingsPrefsTitle": {
+    "message": "환경설정"
+  },
+  "settingsHdOnly": {
+    "message": "HD 음질만"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "최소 128 kbps"
+  },
+  "settingsNotifications": {
+    "message": "알림"
+  },
+  "settingsNotificationsDesc": {
+    "message": "방송 시작 시 알림"
+  },
+  "settingsCompact": {
+    "message": "미니 플레이어"
+  },
+  "settingsCompactDesc": {
+    "message": "한 줄 슬림 플레이어 바"
+  },
+  "settingsCustomStation": {
+    "message": "사용자 지정 방송"
+  },
+  "settingsAddStreamUrl": {
+    "message": "스트림 URL 추가"
+  },
+  "settingsFavoritesBackup": {
+    "message": "즐겨찾기 백업"
+  },
+  "settingsExport": {
+    "message": "내보내기"
+  },
+  "settingsImport": {
+    "message": "가져오기"
+  },
+  "settingsShortcutsHint": {
+    "message": "Space · 재생/정지 · ← → · 다음/이전"
+  },
+  "addStationTitle": {
+    "message": "방송국 추가"
+  },
+  "addStationDesc": {
+    "message": "스트림 또는 재생목록 URL 입력 (.m3u / .pls)"
+  },
+  "addStationNamePlaceholder": {
+    "message": "방송국 이름"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "스트림 URL (https://...)"
+  },
+  "addStationErrRequired": {
+    "message": "이름과 스트림 URL을 입력하세요"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "올바른 URL을 입력하세요 (https://...)"
+  },
+  "addStationSavePlay": {
+    "message": "저장 및 재생"
+  }
+}

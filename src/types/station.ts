@@ -1,3 +1,5 @@
+import type { SupportedLocale } from '@/lib/i18n';
+
 export interface RadioStation {
   changeuuid: string;
   stationuuid: string;
@@ -81,4 +83,6 @@ export interface AppSettings {
   searchProvider?: 'youtube-music' | 'spotify' | 'apple' | 'soundcloud';
   /** Tip row dismissed forever. */
   hideSupportTip?: boolean;
+  /** UI language override ('auto' uses browser UI locale). */
+  language?: SupportedLocale;
 }

@@ -1,6 +1,7 @@
 import type { RadioStation } from '@/types/station';
 import { StationList } from './StationList';
 import { EmptyState } from '@/components/EmptyState';
+import { useI18n } from '@/hooks/useI18n';
 import { Heart } from 'lucide-react';
 
 interface FavoritesListProps {
@@ -20,12 +21,13 @@ export function FavoritesList({
   onPlay,
   onToggleFavorite,
 }: FavoritesListProps) {
+  const { t } = useI18n();
   if (favorites.length === 0) {
     return (
       <EmptyState
         icon={Heart}
-        title="No favorites yet"
-        description="Tap the heart on any station to save it here"
+        title={t('favoritesEmptyTitle', 'No favorites yet')}
+        description={t('favoritesEmptyDesc', 'Tap the heart on any station to save it here')}
       />
     );
   }

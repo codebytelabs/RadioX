@@ -1,0 +1,358 @@
+{
+  "extName": {
+    "message": "RadioX - Internet Radio Player & FM",
+    "description": "Extension name shown in Chrome Web Store (max 45 chars)"
+  },
+  "extDescription": {
+    "message": "Free internet radio player for Chrome. 40,000+ live online & FM stations. Background play, EQ, sleep timer. RadioX adds no ads.",
+    "description": "Extension description shown in Chrome Web Store (max 132 chars)"
+  },
+  "extActionTitle": {
+    "message": "RadioX - Internet Radio"
+  },
+  "cmdTogglePlay": {
+    "message": "Play or pause radio"
+  },
+  "cmdStopPlayback": {
+    "message": "Stop playback"
+  },
+  "cmdSkipNext": {
+    "message": "Next station in queue"
+  },
+  "cmdSkipPrev": {
+    "message": "Previous station in queue"
+  },
+  "headerTagline": {
+    "message": "Listen worldwide"
+  },
+  "openSidePanel": {
+    "message": "Open in side panel"
+  },
+  "searchPlaceholder": {
+    "message": "Search…"
+  },
+  "searchResultsCount": {
+    "message": "$1 results for \"$2\""
+  },
+  "searchEmpty": {
+    "message": "Nothing found for \"$1\""
+  },
+  "tabHome": {
+    "message": "Home"
+  },
+  "tabBrowse": {
+    "message": "Browse"
+  },
+  "tabSaved": {
+    "message": "Saved"
+  },
+  "tabRecent": {
+    "message": "Recent"
+  },
+  "customSection": {
+    "message": "Custom"
+  },
+  "featuredLabel": {
+    "message": "Featured"
+  },
+  "worldTopTitle": {
+    "message": "World Top"
+  },
+  "worldTopSubtitle": {
+    "message": "Recognizable stations across every region"
+  },
+  "worldTopEmpty": {
+    "message": "World Top unavailable offline"
+  },
+  "popularNowTitle": {
+    "message": "Popular Now"
+  },
+  "popularNowSubtitle": {
+    "message": "Live listens · brand-deduped worldwide"
+  },
+  "popularNowEmpty": {
+    "message": "Charts loading…"
+  },
+  "trendingTitle": {
+    "message": "Trending"
+  },
+  "trendingSubtitle": {
+    "message": "Rising right now"
+  },
+  "collectionsTitle": {
+    "message": "Collections"
+  },
+  "collectionsSubtitle": {
+    "message": "Regions & moods"
+  },
+  "deepCutsTitle": {
+    "message": "Deep Cuts"
+  },
+  "deepCutsSubtitle": {
+    "message": "Hand-picked streams worth discovering"
+  },
+  "publicRadioTitle": {
+    "message": "Public Radio"
+  },
+  "publicRadioSubtitle": {
+    "message": "Public broadcasters worldwide"
+  },
+  "newsTalkTitle": {
+    "message": "News & Talk"
+  },
+  "newsTalkSubtitle": {
+    "message": "Live news and spoken word"
+  },
+  "seeAll": {
+    "message": "See all"
+  },
+  "nothingHereYet": {
+    "message": "Nothing here yet"
+  },
+  "backLabel": {
+    "message": "Back"
+  },
+  "browsePlaylists": {
+    "message": "Playlists"
+  },
+  "browseGenres": {
+    "message": "Genres"
+  },
+  "browseCountries": {
+    "message": "Countries"
+  },
+  "browseLanguages": {
+    "message": "Languages"
+  },
+  "continentAll": {
+    "message": "All"
+  },
+  "continentEu": {
+    "message": "Europe"
+  },
+  "continentNa": {
+    "message": "N. America"
+  },
+  "continentSa": {
+    "message": "LatAm"
+  },
+  "continentAs": {
+    "message": "Asia-Pac"
+  },
+  "continentAf": {
+    "message": "Africa/MENA"
+  },
+  "favoritesEmptyTitle": {
+    "message": "No favorites yet"
+  },
+  "favoritesEmptyDesc": {
+    "message": "Tap the heart on any station to save it here"
+  },
+  "recentStations": {
+    "message": "Stations"
+  },
+  "recentTracks": {
+    "message": "Tracks"
+  },
+  "recentEmptyTitle": {
+    "message": "No recent stations"
+  },
+  "recentEmptyDesc": {
+    "message": "Stations you play show up here for quick access"
+  },
+  "tracksCount": {
+    "message": "$1 tracks"
+  },
+  "tracksFreeLimit": {
+    "message": "free limit"
+  },
+  "tracksClear": {
+    "message": "Clear"
+  },
+  "tracksEmpty": {
+    "message": "Tracks appear here when stations send song metadata"
+  },
+  "findSong": {
+    "message": "Find song"
+  },
+  "saveTrack": {
+    "message": "Save track"
+  },
+  "unsaveTrack": {
+    "message": "Unsave track"
+  },
+  "playerLive": {
+    "message": "LIVE"
+  },
+  "playerPlay": {
+    "message": "Play"
+  },
+  "playerPause": {
+    "message": "Pause"
+  },
+  "playerStop": {
+    "message": "Stop"
+  },
+  "playerPrevious": {
+    "message": "Previous"
+  },
+  "playerNext": {
+    "message": "Next"
+  },
+  "playerMute": {
+    "message": "Mute"
+  },
+  "playerUnmute": {
+    "message": "Unmute"
+  },
+  "playerFavorite": {
+    "message": "Favorite"
+  },
+  "reviewTitle": {
+    "message": "Enjoying RadioX?"
+  },
+  "reviewBody": {
+    "message": "Leave an optional review on the Chrome Web Store."
+  },
+  "reviewCta": {
+    "message": "Review RadioX"
+  },
+  "dismissLabel": {
+    "message": "Dismiss"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "settingsSleep": {
+    "message": "Sleep"
+  },
+  "settingsSleepOff": {
+    "message": "Off"
+  },
+  "settingsSleepStopsAt": {
+    "message": "Stops $1"
+  },
+  "settingsLanguage": {
+    "message": "Language"
+  },
+  "settingsLanguageAuto": {
+    "message": "Auto (Browser)"
+  },
+  "settingsSupportTitle": {
+    "message": "Support RadioX"
+  },
+  "settingsSupporterBadge": {
+    "message": "Supporter"
+  },
+  "settingsSupportDesc": {
+    "message": "Tips help keep RadioX free (RadioX adds no ads or analytics). Supporters can view and export up to 200 recent tracks."
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "Supporter code"
+  },
+  "settingsUnlock": {
+    "message": "Unlock"
+  },
+  "settingsCodeUnlocked": {
+    "message": "Supporter unlocked — thank you!"
+  },
+  "settingsCodeInvalid": {
+    "message": "Code not recognized"
+  },
+  "settingsExportCsv": {
+    "message": "Export track log CSV"
+  },
+  "recentSupportDesc": {
+    "message": "RadioX adds no ads. Optional tips unlock up to 200 recent tracks + CSV export."
+  },
+  "settingsFindSongDesc": {
+    "message": "Opens when you tap the link icon on a track (Recent → Tracks) or Find on the player."
+  },
+  "settingsEqLabel": {
+    "message": "Equalizer"
+  },
+  "settingsEqDesc": {
+    "message": "5-band EQ on playback"
+  },
+  "eqFlat": {
+    "message": "Flat"
+  },
+  "eqBass": {
+    "message": "Bass Boost"
+  },
+  "eqTreble": {
+    "message": "Treble"
+  },
+  "eqVocal": {
+    "message": "Vocal"
+  },
+  "eqRock": {
+    "message": "Rock"
+  },
+  "eqElectronic": {
+    "message": "Electronic"
+  },
+  "eqAcoustic": {
+    "message": "Acoustic"
+  },
+  "settingsPrefsTitle": {
+    "message": "Preferences"
+  },
+  "settingsHdOnly": {
+    "message": "HD only"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "128 kbps minimum"
+  },
+  "settingsNotifications": {
+    "message": "Notifications"
+  },
+  "settingsNotificationsDesc": {
+    "message": "When a station starts"
+  },
+  "settingsCompact": {
+    "message": "Compact player"
+  },
+  "settingsCompactDesc": {
+    "message": "Slim single-row player bar"
+  },
+  "settingsCustomStation": {
+    "message": "Custom station"
+  },
+  "settingsAddStreamUrl": {
+    "message": "Add stream URL"
+  },
+  "settingsFavoritesBackup": {
+    "message": "Favorites backup"
+  },
+  "settingsExport": {
+    "message": "Export"
+  },
+  "settingsImport": {
+    "message": "Import"
+  },
+  "settingsShortcutsHint": {
+    "message": "Space · play/pause · ← → · skip queue"
+  },
+  "addStationTitle": {
+    "message": "Add Custom Station"
+  },
+  "addStationDesc": {
+    "message": "Enter a direct stream or playlist URL (.m3u / .pls)"
+  },
+  "addStationNamePlaceholder": {
+    "message": "Station name"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "Stream URL (https://...)"
+  },
+  "addStationErrRequired": {
+    "message": "Name and stream URL are required"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "Enter a valid URL (https://...)"
+  },
+  "addStationSavePlay": {
+    "message": "Save & Play"
+  }
+}

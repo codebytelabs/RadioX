@@ -27,14 +27,19 @@ Thumbs.db
 
 # Tooling / local agent cache
 .gstack/
+.vercel/
 graphify-out/
 .cache/
 *.tsbuildinfo
 
 # Chrome Web Store package artifacts (rebuild with npm run build)
 store-assets/*.zip
+*.zip
 *.crx
 *.pem
+
+# Hyperframes local render/snapshot cache
+brag-output/composition/.hyperframes/
 
 # Nested / legacy icon dumps
 icons/_old_wifi_icons/

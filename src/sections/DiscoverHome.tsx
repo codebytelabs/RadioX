@@ -17,6 +17,8 @@ import {
 } from '@/lib/rankedFeeds';
 import { brandKey } from '@/lib/stationRank';
 import { applyQualityFilter } from '@/lib/radioApi';
+import { ReviewPromptBanner } from '@/components/ReviewPromptBanner';
+import { useI18n } from '@/hooks/useI18n';
 import type { RadioStation } from '@/types/station';
 import { ArrowLeft } from 'lucide-react';
 
@@ -33,13 +35,14 @@ interface DiscoverHomeProps {
 }
 
 function DetailHeader({ title, onBack }: { title: string; onBack: () => void }) {
+  const { t } = useI18n();
   return (
     <div className="flex items-center gap-2 px-4 py-2.5 flex-shrink-0">
       <button
         type="button"
         onClick={onBack}
         className="p-1.5 rounded-xl hover:bg-[var(--rx-surface-hover)]"
-        aria-label="Back"
+        aria-label={t('backLabel', 'Back')}
       >
         <ArrowLeft className="w-4 h-4 text-[var(--rx-text-muted)]" />
       </button>
@@ -73,6 +76,7 @@ export function DiscoverHome({
   onPlay,
   onToggleFavorite,
 }: DiscoverHomeProps) {
+  const { t } = useI18n();
   const [featured, setFeatured] = useState<RadioStation[]>([]);
   const [world, setWorld] = useState<RadioStation[]>([]);
   const [popular, setPopular] = useState<RadioStation[]>([]);
@@ -168,6 +172,7 @@ export function DiscoverHome({
   return (
     <ScrollArea className="h-full">
       <div className="pb-4 pt-1">
+        <ReviewPromptBanner />
         <FeaturedStrip
           stations={featured}
           currentStation={currentStation}
@@ -177,12 +182,12 @@ export function DiscoverHome({
         />
 
         <SectionShelf
-          title="World Top"
-          subtitle="Recognizable stations across every region"
+          title={t('worldTopTitle', 'World Top')}
+          subtitle={t('worldTopSubtitle', 'Recognizable stations across every region')}
           loading={loading && world.length === 0}
-          emptyMessage="World Top unavailable offline"
+          emptyMessage={t('worldTopEmpty', 'World Top unavailable offline')}
           seeAllCount={world.length}
-          onSeeAll={() => setDetail({ id: 'world', title: 'World Top', stations: world })}
+          onSeeAll={() => setDetail({ id: 'world', title: t('worldTopTitle', 'World Top'), stations: world })}
         >
           {world.map((s) => (
             <StationCard
@@ -196,12 +201,12 @@ export function DiscoverHome({
         </SectionShelf>
 
         <SectionShelf
-          title="Popular Now"
-          subtitle="Live listens · brand-deduped worldwide"
+          title={t('popularNowTitle', 'Popular Now')}
+          subtitle={t('popularNowSubtitle', 'Live listens · brand-deduped worldwide')}
           loading={loading && popular.length === 0}
-          emptyMessage="Charts loading…"
+          emptyMessage={t('popularNowEmpty', 'Charts loading…')}
           seeAllCount={popular.length}
-          onSeeAll={() => setDetail({ id: 'popular', title: 'Popular Now', stations: popular })}
+          onSeeAll={() => setDetail({ id: 'popular', title: t('popularNowTitle', 'Popular Now'), stations: popular })}
         >
           {popular.map((s) => (
             <StationCard
@@ -216,11 +221,11 @@ export function DiscoverHome({
 
         {trending.length >= 8 && (
           <SectionShelf
-            title="Trending"
-            subtitle="Rising right now"
+            title={t('trendingTitle', 'Trending')}
+            subtitle={t('trendingSubtitle', 'Rising right now')}
             loading={false}
             seeAllCount={trending.length}
-            onSeeAll={() => setDetail({ id: 'trending', title: 'Trending', stations: trending })}
+            onSeeAll={() => setDetail({ id: 'trending', title: t('trendingTitle', 'Trending'), stations: trending })}
           >
             {trending.map((s) => (
               <StationCard
@@ -238,9 +243,9 @@ export function DiscoverHome({
           <div className="flex items-end justify-between px-4 mb-2">
             <div>
               <h2 className="text-[15px] font-semibold text-[var(--rx-text)] tracking-tight leading-none">
-                Collections
+                {t('collectionsTitle', 'Collections')}
               </h2>
-              <p className="text-[10px] text-[var(--rx-text-faint)] mt-1">Regions & moods</p>
+              <p className="text-[10px] text-[var(--rx-text-faint)] mt-1">{t('collectionsSubtitle', 'Regions & moods')}</p>
             </div>
           </div>
           <div className="grid grid-cols-3 gap-2 px-4">
@@ -261,11 +266,11 @@ export function DiscoverHome({
         </section>
 
         <SectionShelf
-          title="Deep Cuts"
-          subtitle="Hand-picked streams worth discovering"
+          title={t('deepCutsTitle', 'Deep Cuts')}
+          subtitle={t('deepCutsSubtitle', 'Hand-picked streams worth discovering')}
           loading={loading && deepCuts.length === 0}
           seeAllCount={deepCuts.length}
-          onSeeAll={() => setDetail({ id: 'deep', title: 'Deep Cuts', stations: deepCuts })}
+          onSeeAll={() => setDetail({ id: 'deep', title: t('deepCutsTitle', 'Deep Cuts'), stations: deepCuts })}
         >
           {deepCuts.map((s) => (
             <StationCard
@@ -279,11 +284,11 @@ export function DiscoverHome({
         </SectionShelf>
 
         <SectionShelf
-          title="Public Radio"
-          subtitle="Public broadcasters worldwide"
+          title={t('publicRadioTitle', 'Public Radio')}
+          subtitle={t('publicRadioSubtitle', 'Public broadcasters worldwide')}
           loading={loading && publicRadio.length === 0}
           seeAllCount={publicRadio.length}
-          onSeeAll={() => setDetail({ id: 'public', title: 'Public Radio', stations: publicRadio })}
+          onSeeAll={() => setDetail({ id: 'public', title: t('publicRadioTitle', 'Public Radio'), stations: publicRadio })}
         >
           {publicRadio.map((s) => (
             <StationCard
@@ -297,11 +302,11 @@ export function DiscoverHome({
         </SectionShelf>
 
         <SectionShelf
-          title="News & Talk"
-          subtitle="Newsrooms and talk radio"
+          title={t('newsTalkTitle', 'News & Talk')}
+          subtitle={t('newsTalkSubtitle', 'Live news and spoken word')}
           loading={loading && news.length === 0}
           seeAllCount={news.length}
-          onSeeAll={() => setDetail({ id: 'news', title: 'News & Talk', stations: news })}
+          onSeeAll={() => setDetail({ id: 'news', title: t('newsTalkTitle', 'News & Talk'), stations: news })}
         >
           {news.map((s) => (
             <StationCard

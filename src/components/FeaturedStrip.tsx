@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { RadioStation } from '@/types/station';
 import { StationArt } from '@/components/StationArt';
 import { formatCountryName } from '@/lib/radioApi';
+import { useI18n } from '@/hooks/useI18n';
 import { Play, Pause, ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface FeaturedStripProps {
@@ -19,6 +20,7 @@ export function FeaturedStrip({
   loading,
   onPlay,
 }: FeaturedStripProps) {
+  const { t } = useI18n();
   const scrollerRef = useRef<HTMLDivElement>(null);
   const [canPrev, setCanPrev] = useState(false);
   const [canNext, setCanNext] = useState(false);
@@ -53,9 +55,9 @@ export function FeaturedStrip({
 
   if (loading && stations.length === 0) {
     return (
-      <section className="mb-4" aria-label="Featured">
+      <section className="mb-4" aria-label={t('featuredLabel', 'Featured')}>
         <p className="px-4 text-[9px] uppercase tracking-[0.14em] text-[var(--rx-accent)] font-medium mb-2">
-          Featured
+          {t('featuredLabel', 'Featured')}
         </p>
         <div className="flex gap-2.5 overflow-hidden px-4">
           {Array.from({ length: 4 }).map((_, i) => (
@@ -75,7 +77,7 @@ export function FeaturedStrip({
     <section className="mb-4" aria-label="Featured stations">
       <div className="flex items-center justify-between px-4 mb-2">
         <p className="text-[9px] uppercase tracking-[0.14em] text-[var(--rx-accent)] font-medium">
-          Featured
+          {t('featuredLabel', 'Featured')}
         </p>
         <div className="flex items-center gap-0.5">
           <button

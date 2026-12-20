@@ -1,14 +1,22 @@
 {
   "manifest_version": 3,
-  "name": "RadioX - Global Internet Radio",
-  "version": "2.6.1",
-  "description": "Premium worldwide internet radio — curated collections, live charts, EQ, sleep timer, and now-playing track log. Ad-free.",
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "version": "2.8.0",
+  "description": "__MSG_extDescription__",
+  "omnibox": {
+    "keyword": "rx"
+  },
   "permissions": [
     "offscreen",
     "storage",
     "notifications",
-    "alarms"
+    "alarms",
+    "sidePanel"
   ],
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
   "host_permissions": [
     "https://*.radio-browser.info/*",
     "https://*/*",
@@ -26,7 +34,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "RadioX - Internet Radio"
+    "default_title": "__MSG_extActionTitle__"
   },
   "icons": {
     "16": "icons/icon16.png",
@@ -40,29 +48,35 @@
         "default": "MediaPlayPause",
         "mac": "MediaPlayPause"
       },
-      "description": "Play or pause radio"
+      "description": "__MSG_cmdTogglePlay__"
     },
     "stop-playback": {
       "suggested_key": {
         "default": "MediaStop",
         "mac": "MediaStop"
       },
-      "description": "Stop playback"
+      "description": "__MSG_cmdStopPlayback__"
     },
     "skip-next": {
       "suggested_key": {
         "default": "MediaNextTrack",
         "mac": "MediaNextTrack"
       },
-      "description": "Next station in queue"
+      "description": "__MSG_cmdSkipNext__"
     },
     "skip-prev": {
       "suggested_key": {
         "default": "MediaPrevTrack",
         "mac": "MediaPrevTrack"
       },
-      "description": "Previous station in queue"
+      "description": "__MSG_cmdSkipPrev__"
     }
   },
-  "minimum_chrome_version": "109"
+  "web_accessible_resources": [
+    {
+      "resources": ["welcome.html", "icons/*"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "minimum_chrome_version": "116"
 }

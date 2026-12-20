@@ -1,0 +1,356 @@
+{
+  "extName": {
+    "message": "RadioX - Rádio Online e FM ao Vivo"
+  },
+  "extDescription": {
+    "message": "Rádio online grátis para Chrome. +40.000 estações ao vivo e FM. Segundo plano, EQ e timer. O RadioX não adiciona anúncios."
+  },
+  "extActionTitle": {
+    "message": "RadioX - Rádio Online"
+  },
+  "cmdTogglePlay": {
+    "message": "Tocar ou pausar rádio"
+  },
+  "cmdStopPlayback": {
+    "message": "Parar reprodução"
+  },
+  "cmdSkipNext": {
+    "message": "Próxima estação na fila"
+  },
+  "cmdSkipPrev": {
+    "message": "Estação anterior na fila"
+  },
+  "headerTagline": {
+    "message": "Ouça o mundo todo"
+  },
+  "openSidePanel": {
+    "message": "Abrir no painel lateral"
+  },
+  "searchPlaceholder": {
+    "message": "Buscar…"
+  },
+  "searchResultsCount": {
+    "message": "$1 resultados para \"$2\""
+  },
+  "searchEmpty": {
+    "message": "Nada encontrado para \"$1\""
+  },
+  "tabHome": {
+    "message": "Início"
+  },
+  "tabBrowse": {
+    "message": "Explorar"
+  },
+  "tabSaved": {
+    "message": "Salvos"
+  },
+  "tabRecent": {
+    "message": "Recentes"
+  },
+  "customSection": {
+    "message": "Personalizadas"
+  },
+  "featuredLabel": {
+    "message": "Destaque"
+  },
+  "worldTopTitle": {
+    "message": "Top Mundial"
+  },
+  "worldTopSubtitle": {
+    "message": "Estações famosas em todas as regiões"
+  },
+  "worldTopEmpty": {
+    "message": "Top Mundial indisponível offline"
+  },
+  "popularNowTitle": {
+    "message": "Populares Agora"
+  },
+  "popularNowSubtitle": {
+    "message": "Ouvintes ao vivo · sem duplicatas"
+  },
+  "popularNowEmpty": {
+    "message": "Carregando paradas…"
+  },
+  "trendingTitle": {
+    "message": "Em Alta"
+  },
+  "trendingSubtitle": {
+    "message": "Crescendo agora"
+  },
+  "collectionsTitle": {
+    "message": "Coleções"
+  },
+  "collectionsSubtitle": {
+    "message": "Regiões e estilos"
+  },
+  "deepCutsTitle": {
+    "message": "Descobertas"
+  },
+  "deepCutsSubtitle": {
+    "message": "Rádios selecionadas para descobrir"
+  },
+  "publicRadioTitle": {
+    "message": "Rádio Pública"
+  },
+  "publicRadioSubtitle": {
+    "message": "Emissoras públicas do mundo todo"
+  },
+  "newsTalkTitle": {
+    "message": "Notícias e Debates"
+  },
+  "newsTalkSubtitle": {
+    "message": "Notícias ao vivo e programas falados"
+  },
+  "seeAll": {
+    "message": "Ver tudo"
+  },
+  "nothingHereYet": {
+    "message": "Nada por aqui ainda"
+  },
+  "backLabel": {
+    "message": "Voltar"
+  },
+  "browsePlaylists": {
+    "message": "Playlists"
+  },
+  "browseGenres": {
+    "message": "Gêneros"
+  },
+  "browseCountries": {
+    "message": "Países"
+  },
+  "browseLanguages": {
+    "message": "Idiomas"
+  },
+  "continentAll": {
+    "message": "Todos"
+  },
+  "continentEu": {
+    "message": "Europa"
+  },
+  "continentNa": {
+    "message": "Am. Norte"
+  },
+  "continentSa": {
+    "message": "LatAm"
+  },
+  "continentAs": {
+    "message": "Ásia-Pac."
+  },
+  "continentAf": {
+    "message": "África/MENA"
+  },
+  "favoritesEmptyTitle": {
+    "message": "Nenhum favorito ainda"
+  },
+  "favoritesEmptyDesc": {
+    "message": "Toque no coração de uma estação para salvá-la aqui"
+  },
+  "recentStations": {
+    "message": "Estações"
+  },
+  "recentTracks": {
+    "message": "Faixas"
+  },
+  "recentEmptyTitle": {
+    "message": "Nenhuma estação recente"
+  },
+  "recentEmptyDesc": {
+    "message": "As estações que você ouvir aparecem aqui"
+  },
+  "tracksCount": {
+    "message": "$1 faixas"
+  },
+  "tracksFreeLimit": {
+    "message": "limite grátis"
+  },
+  "tracksClear": {
+    "message": "Limpar"
+  },
+  "tracksEmpty": {
+    "message": "As faixas aparecem quando a estação envia metadados"
+  },
+  "findSong": {
+    "message": "Buscar música"
+  },
+  "saveTrack": {
+    "message": "Salvar faixa"
+  },
+  "unsaveTrack": {
+    "message": "Remover faixa"
+  },
+  "playerLive": {
+    "message": "AO VIVO"
+  },
+  "playerPlay": {
+    "message": "Tocar"
+  },
+  "playerPause": {
+    "message": "Pausar"
+  },
+  "playerStop": {
+    "message": "Parar"
+  },
+  "playerPrevious": {
+    "message": "Anterior"
+  },
+  "playerNext": {
+    "message": "Próxima"
+  },
+  "playerMute": {
+    "message": "Silenciar"
+  },
+  "playerUnmute": {
+    "message": "Ativar som"
+  },
+  "playerFavorite": {
+    "message": "Favoritar"
+  },
+  "reviewTitle": {
+    "message": "Curtindo o RadioX?"
+  },
+  "reviewBody": {
+    "message": "Deixe uma avaliação opcional na Chrome Web Store."
+  },
+  "reviewCta": {
+    "message": "Avaliar RadioX"
+  },
+  "dismissLabel": {
+    "message": "Fechar"
+  },
+  "settingsTitle": {
+    "message": "Configurações"
+  },
+  "settingsSleep": {
+    "message": "Timer"
+  },
+  "settingsSleepOff": {
+    "message": "Desl."
+  },
+  "settingsSleepStopsAt": {
+    "message": "Para $1"
+  },
+  "settingsLanguage": {
+    "message": "Idioma"
+  },
+  "settingsLanguageAuto": {
+    "message": "Auto (Navegador)"
+  },
+  "settingsSupportTitle": {
+    "message": "Apoiar o RadioX"
+  },
+  "settingsSupporterBadge": {
+    "message": "Apoiador"
+  },
+  "settingsSupportDesc": {
+    "message": "Apoios mantêm o RadioX grátis (o RadioX não adiciona anúncios nem rastreio). Apoiadores veem e exportam até 200 faixas recentes."
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "Código de apoiador"
+  },
+  "settingsUnlock": {
+    "message": "Ativar"
+  },
+  "settingsCodeUnlocked": {
+    "message": "Apoiador ativado — obrigado!"
+  },
+  "settingsCodeInvalid": {
+    "message": "Código inválido"
+  },
+  "settingsExportCsv": {
+    "message": "Exportar faixas (CSV)"
+  },
+  "recentSupportDesc": {
+    "message": "O RadioX não adiciona anúncios. Apoios opcionais liberam até 200 faixas recentes + exportação CSV."
+  },
+  "settingsFindSongDesc": {
+    "message": "Abre ao tocar no ícone de link em uma faixa (Recentes → Faixas) ou em Buscar no player."
+  },
+  "settingsEqLabel": {
+    "message": "Equalizador"
+  },
+  "settingsEqDesc": {
+    "message": "EQ de 5 bandas na reprodução"
+  },
+  "eqFlat": {
+    "message": "Neutro"
+  },
+  "eqBass": {
+    "message": "Graves"
+  },
+  "eqTreble": {
+    "message": "Agudos"
+  },
+  "eqVocal": {
+    "message": "Vocal"
+  },
+  "eqRock": {
+    "message": "Rock"
+  },
+  "eqElectronic": {
+    "message": "Eletrônica"
+  },
+  "eqAcoustic": {
+    "message": "Acústico"
+  },
+  "settingsPrefsTitle": {
+    "message": "Preferências"
+  },
+  "settingsHdOnly": {
+    "message": "Somente HD"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "Mínimo de 128 kbps"
+  },
+  "settingsNotifications": {
+    "message": "Notificações"
+  },
+  "settingsNotificationsDesc": {
+    "message": "Quando uma estação iniciar"
+  },
+  "settingsCompact": {
+    "message": "Player compacto"
+  },
+  "settingsCompactDesc": {
+    "message": "Barra fina em uma linha"
+  },
+  "settingsCustomStation": {
+    "message": "Estação personalizada"
+  },
+  "settingsAddStreamUrl": {
+    "message": "Adicionar URL de stream"
+  },
+  "settingsFavoritesBackup": {
+    "message": "Backup de favoritos"
+  },
+  "settingsExport": {
+    "message": "Exportar"
+  },
+  "settingsImport": {
+    "message": "Importar"
+  },
+  "settingsShortcutsHint": {
+    "message": "Espaço · tocar/pausar · ← → · pular"
+  },
+  "addStationTitle": {
+    "message": "Adicionar estação"
+  },
+  "addStationDesc": {
+    "message": "Informe a URL direta ou playlist (.m3u / .pls)"
+  },
+  "addStationNamePlaceholder": {
+    "message": "Nome da estação"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "URL do stream (https://...)"
+  },
+  "addStationErrRequired": {
+    "message": "Nome e URL são obrigatórios"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "Informe uma URL válida (https://...)"
+  },
+  "addStationSavePlay": {
+    "message": "Salvar e tocar"
+  }
+}

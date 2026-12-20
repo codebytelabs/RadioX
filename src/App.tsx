@@ -12,25 +12,67 @@ import { usePlayer } from '@/hooks/usePlayer';
 import { useFavorites, useRecentStations } from '@/hooks/useChromeStorage';
 import { useSettings } from '@/hooks/useSettings';
 import { useCustomStations } from '@/hooks/useCustomStations';
+import { useI18n } from '@/hooks/useI18n';
 import { searchAllSources } from '@/lib/stationFeeds';
 import { applyQualityFilter } from '@/lib/radioApi';
 import { bumpSession, addListenSeconds } from '@/lib/support';
 import type { RadioStation } from '@/types/station';
 import type { SearchProvider } from '@/lib/trackLog';
-import { Home, Heart, Clock, Compass } from 'lucide-react';
+import { Home, Heart, Clock, Compass, PanelRightOpen } from 'lucide-react';
+
+export type AppSurface = 'popup' | 'sidepanel';
 
 type MainTab = 'home' | 'browse' | 'favorites' | 'recent';
 
-function App() {
+function shouldIgnoreGlobalShortcut(target: EventTarget | null): boolean {
+  if (!target || typeof target !== 'object') return false;
+  const el = target as {
+    tagName?: string;
+    isContentEditable?: boolean;
+    getAttribute?: (name: string) => string | null;
+    closest?: (selector: string) => unknown;
+  };
+  const tag = el.tagName?.toUpperCase();
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || tag === 'BUTTON' || tag === 'A') {
+    return true;
+  }
+  if (el.isContentEditable) return true;
+  const ce = el.getAttribute?.('contenteditable');
+  if (ce === '' || ce === 'true') return true;
+  const role = el.getAttribute?.('role');
+  if (role === 'slider' || role === 'dialog') return true;
+  if (
+    el.closest?.(
+      'input, textarea, select, button, a, [role="slider"], [role="dialog"], [contenteditable="true"], [data-radix-popper-content-wrapper]'
+    )
+  ) {
+    return true;
+  }
+  return false;
+}
+
+interface AppProps {
+  surface?: AppSurface;
+}
+
+function App({ surface = 'popup' }: AppProps) {
+  const isSidePanel = surface === 'sidepanel';
   const [activeTab, setActiveTab] = useState<MainTab>('home');
   const [recentSegment, setRecentSegment] = useState<'stations' | 'tracks'>('stations');
   const [searchResults, setSearchResults] = useState<RadioStation[]>([]);
   const [isSearching, setIsSearching] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const listenTick = useRef<number | null>(null);
+  const windowIdRef = useRef<number | null>(null);
+
+  const canOpenSidePanel =
+    surface === 'popup' &&
+    typeof chrome !== 'undefined' &&
+    typeof chrome.sidePanel?.open === 'function';
 
   const player = usePlayer();
   const { settings } = useSettings();
+  const { t } = useI18n();
   const { favorites, addFavorite, removeFavorite, isFavorite } = useFavorites();
   const { recent, loadRecent } = useRecentStations();
   const { customStations, addCustomStation } = useCustomStations();
@@ -46,20 +88,67 @@ function App() {
   );
 
   useEffect(() => {
-    bumpSession().catch(() => {});
-  }, []);
+    if (!canOpenSidePanel || typeof chrome.windows?.getCurrent !== 'function') return;
+    let cancelled = false;
+    try {
+      const res = chrome.windows.getCurrent();
+      if (res && typeof res.then === 'function') {
+        res
+          .then((win) => {
+            if (!cancelled && typeof win?.id === 'number') {
+              windowIdRef.current = win.id;
+            }
+          })
+          .catch(() => {
+            // graceful fallback if windowId cannot be resolved
+          });
+      }
+    } catch {
+      // graceful fallback
+    }
+    return () => {
+      cancelled = true;
+    };
+  }, [canOpenSidePanel]);
+
+  const handleOpenSidePanel = () => {
+    if (!canOpenSidePanel) return;
+    const windowId = windowIdRef.current;
+    if (typeof windowId !== 'number') return;
+    try {
+      const result = chrome.sidePanel.open({ windowId });
+      if (result && typeof result.catch === 'function') {
+        result.catch(() => {
+          // graceful fallback if browser refuses open
+        });
+      }
+    } catch {
+      // graceful fallback
+    }
+  };
 
   useEffect(() => {
-    if (listenTick.current) window.clearInterval(listenTick.current);
-    if (player.isPlaying) {
+    if (surface !== 'popup') return;
+    bumpSession().catch(() => {});
+  }, [surface]);
+
+  useEffect(() => {
+    if (listenTick.current) {
+      window.clearInterval(listenTick.current);
+      listenTick.current = null;
+    }
+    if (surface === 'popup' && player.isPlaying) {
       listenTick.current = window.setInterval(() => {
         addListenSeconds(15).catch(() => {});
       }, 15_000);
     }
     return () => {
-      if (listenTick.current) window.clearInterval(listenTick.current);
+      if (listenTick.current) {
+        window.clearInterval(listenTick.current);
+        listenTick.current = null;
+      }
     };
-  }, [player.isPlaying]);
+  }, [surface, player.isPlaying]);
 
   const handleSearch = useCallback(async (query: string) => {
     setSearchQuery(query);
@@ -91,7 +180,8 @@ function App() {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement) return;
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (shouldIgnoreGlobalShortcut(e.target)) return;
       if (e.code === 'Space') { e.preventDefault(); player.togglePlay(); }
       if (e.code === 'ArrowRight') player.skipNext();
       if (e.code === 'ArrowLeft') player.skipPrev();
@@ -104,14 +194,14 @@ function App() {
   const inSearch = searchQuery.trim().length >= 2;
 
   const mainTabs: { id: MainTab; label: string; icon: typeof Home }[] = [
-    { id: 'home', label: 'Home', icon: Home },
-    { id: 'browse', label: 'Browse', icon: Compass },
-    { id: 'favorites', label: 'Saved', icon: Heart },
-    { id: 'recent', label: 'Recent', icon: Clock },
+    { id: 'home', label: t('tabHome', 'Home'), icon: Home },
+    { id: 'browse', label: t('tabBrowse', 'Browse'), icon: Compass },
+    { id: 'favorites', label: t('tabSaved', 'Saved'), icon: Heart },
+    { id: 'recent', label: t('tabRecent', 'Recent'), icon: Clock },
   ];
 
   return (
-    <div className={`rx-app flex flex-col h-[580px] ${isLive ? 'rx-ambient-live' : 'rx-ambient'} overflow-hidden`}>
+    <div className={`rx-app flex flex-col w-full ${isSidePanel ? 'h-screen' : 'h-[580px]'} ${isLive ? 'rx-ambient-live' : 'rx-ambient'} overflow-hidden`}>
       <header className="flex items-center justify-between px-4 pt-3.5 pb-1 flex-shrink-0">
         <div className="flex items-center gap-2.5 min-w-0">
           <img
@@ -127,15 +217,28 @@ function App() {
               RadioX
             </h1>
             <p className="text-[9px] text-[var(--rx-text-faint)] mt-1 tracking-[0.1em] uppercase">
-              Listen worldwide
+              {t('headerTagline', 'Listen worldwide')}
             </p>
           </div>
         </div>
-        <SettingsSheet
-          favorites={allFavorites}
-          onImportFavorites={async (stations) => { for (const s of stations.slice(0, 100)) await addFavorite(s); }}
-          onAddCustom={async (station) => { await addCustomStation(station); await handlePlayStation(station); }}
-        />
+        <div className="flex items-center gap-1 flex-shrink-0">
+          {canOpenSidePanel && (
+            <button
+              type="button"
+              onClick={handleOpenSidePanel}
+              aria-label={t('openSidePanel', 'Open in side panel')}
+              title={t('openSidePanel', 'Open in side panel')}
+              className="p-2 rounded-lg text-[var(--rx-text-muted)] hover:text-[var(--rx-text)] hover:bg-[var(--rx-surface-hover)] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[var(--rx-accent)] focus-visible:outline-offset-2"
+            >
+              <PanelRightOpen className="w-4 h-4" />
+            </button>
+          )}
+          <SettingsSheet
+            favorites={allFavorites}
+            onImportFavorites={async (stations) => { for (const s of stations.slice(0, 100)) await addFavorite(s); }}
+            onAddCustom={async (station) => { await addCustomStation(station); await handlePlayStation(station); }}
+          />
+        </div>
       </header>
 
       <SearchBar onSearch={handleSearch} isSearching={isSearching} />
@@ -163,7 +266,7 @@ function App() {
         {inSearch ? (
           <ScrollArea className="h-full px-4">
             <p className="text-[10px] text-[var(--rx-text-faint)] py-2">
-              {searchResults.length} results for &ldquo;{searchQuery}&rdquo;
+              {t('searchResultsCount', '$1 results for "$2"', [searchResults.length, searchQuery])}
             </p>
             <StationList
               stations={searchResults}
@@ -173,7 +276,7 @@ function App() {
               onPlay={(s) => handlePlayStation(s, searchResults)}
               onToggleFavorite={toggleFavorite}
               isLoading={isSearching}
-              emptyMessage={`Nothing found for "${searchQuery}"`}
+              emptyMessage={t('searchEmpty', 'Nothing found for "$1"', [searchQuery])}
             />
           </ScrollArea>
         ) : activeTab === 'home' ? (
@@ -198,7 +301,7 @@ function App() {
           <ScrollArea className="h-full px-4">
             {customStations.length > 0 && (
               <>
-                <p className="text-[9px] text-[var(--rx-text-faint)] uppercase tracking-wider py-2">Custom</p>
+                <p className="text-[9px] text-[var(--rx-text-faint)] uppercase tracking-wider py-2">{t('customSection', 'Custom')}</p>
                 <StationList
                   stations={customStations}
                   currentStation={player.currentStation}

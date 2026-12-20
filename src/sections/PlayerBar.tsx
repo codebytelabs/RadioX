@@ -9,6 +9,7 @@ import {
   SkipBack, SkipForward, ExternalLink,
 } from 'lucide-react';
 import { Slider } from '@/components/ui/slider';
+import { useI18n } from '@/hooks/useI18n';
 import type { RadioStation } from '@/types/station';
 
 interface PlayerBarProps {
@@ -50,6 +51,7 @@ export function PlayerBar({
   onSkipPrev,
   onTrackClick,
 }: PlayerBarProps) {
+  const { t } = useI18n();
   const hasQueue = queueLength > 1;
   const canPrev = hasQueue && queueIndex > 0;
   const canNext = hasQueue && queueIndex < queueLength - 1;
@@ -60,8 +62,8 @@ export function PlayerBar({
       type="button"
       onClick={() => openExternal(findUrl)}
       className="rx-transport-btn"
-      aria-label="Find song"
-      title="Find song"
+      aria-label={t('findSong', 'Find song')}
+      title={t('findSong', 'Find song')}
     >
       <ExternalLink className="w-3.5 h-3.5" />
     </button>
@@ -81,7 +83,7 @@ export function PlayerBar({
           </div>
           {isPlaying && (
             <span className="text-[8px] font-semibold tracking-wider text-[var(--rx-accent)] px-1.5 py-0.5 rounded bg-[var(--rx-accent-soft)]">
-              LIVE
+              {t('playerLive', 'LIVE')}
             </span>
           )}
           <button
@@ -89,11 +91,11 @@ export function PlayerBar({
             onClick={onSkipPrev}
             disabled={!canPrev}
             className="rx-transport-btn p-1.5 disabled:opacity-25"
-            aria-label="Previous"
+            aria-label={t('playerPrevious', 'Previous')}
           >
             <SkipBack className="w-3.5 h-3.5" />
           </button>
-          <button type="button" onClick={onTogglePlay} disabled={isLoading} className="rx-play-btn !w-9 !h-9" data-playing={isPlaying} aria-label={isPlaying ? 'Pause' : 'Play'}>
+          <button type="button" onClick={onTogglePlay} disabled={isLoading} className="rx-play-btn !w-9 !h-9" data-playing={isPlaying} aria-label={isPlaying ? t('playerPause', 'Pause') : t('playerPlay', 'Play')}>
             {isLoading ? (
               <div className="w-3.5 h-3.5 border-2 border-[var(--rx-bg)] border-t-transparent rounded-full animate-spin" />
             ) : isPlaying ? (
@@ -107,11 +109,11 @@ export function PlayerBar({
             onClick={onSkipNext}
             disabled={!canNext}
             className="rx-transport-btn p-1.5 disabled:opacity-25"
-            aria-label="Next"
+            aria-label={t('playerNext', 'Next')}
           >
             <SkipForward className="w-3.5 h-3.5" />
           </button>
-          <button type="button" onClick={onToggleFavorite} className="rx-transport-btn p-1.5" aria-label="Favorite">
+          <button type="button" onClick={onToggleFavorite} className="rx-transport-btn p-1.5" aria-label={t('playerFavorite', 'Favorite')}>
             <Heart className={`w-3.5 h-3.5 ${isFavorite ? 'fill-[var(--rx-favorite)] text-[var(--rx-favorite)]' : ''}`} />
           </button>
           {findSongBtn}
@@ -147,7 +149,7 @@ export function PlayerBar({
                 <p className="text-[13px] font-semibold text-[var(--rx-text)] truncate leading-tight">{station.name}</p>
                 {isPlaying && (
                   <span className="flex-shrink-0 text-[8px] font-semibold tracking-wider text-[var(--rx-accent)] px-1.5 py-0.5 rounded bg-[var(--rx-accent-soft)]">
-                    LIVE
+                    {t('playerLive', 'LIVE')}
                   </span>
                 )}
               </div>
@@ -156,7 +158,7 @@ export function PlayerBar({
           )}
         </div>
 
-        <button type="button" onClick={onTogglePlay} disabled={isLoading} className="rx-play-btn flex-shrink-0 disabled:opacity-50" data-playing={isPlaying} aria-label={isPlaying ? 'Pause' : 'Play'}>
+        <button type="button" onClick={onTogglePlay} disabled={isLoading} className="rx-play-btn flex-shrink-0 disabled:opacity-50" data-playing={isPlaying} aria-label={isPlaying ? t('playerPause', 'Pause') : t('playerPlay', 'Play')}>
           {isLoading ? (
             <div className="w-4 h-4 border-2 border-[var(--rx-bg)] border-t-transparent rounded-full animate-spin" />
           ) : isPlaying ? (
@@ -168,7 +170,7 @@ export function PlayerBar({
       </div>
 
       <div className="flex items-center gap-0.5 px-3 pb-3">
-        <button type="button" onClick={() => onVolumeChange(volume === 0 ? 0.8 : 0)} className="rx-transport-btn" aria-label={volume === 0 ? 'Unmute' : 'Mute'}>
+        <button type="button" onClick={() => onVolumeChange(volume === 0 ? 0.8 : 0)} className="rx-transport-btn" aria-label={volume === 0 ? t('playerUnmute', 'Unmute') : t('playerMute', 'Mute')}>
           {volume === 0 ? <VolumeX className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
         </button>
         <Slider
@@ -186,11 +188,11 @@ export function PlayerBar({
           onClick={onSkipPrev}
           disabled={!canPrev}
           className="rx-transport-btn disabled:opacity-25"
-          aria-label="Previous"
+          aria-label={t('playerPrevious', 'Previous')}
         >
           <SkipBack className="w-4 h-4" />
         </button>
-        <button type="button" onClick={onToggleFavorite} className="rx-transport-btn" aria-label="Favorite">
+        <button type="button" onClick={onToggleFavorite} className="rx-transport-btn" aria-label={t('playerFavorite', 'Favorite')}>
           <Heart className={`w-4 h-4 ${isFavorite ? 'fill-[var(--rx-favorite)] text-[var(--rx-favorite)]' : ''}`} />
         </button>
         {findSongBtn}
@@ -199,11 +201,11 @@ export function PlayerBar({
           onClick={onSkipNext}
           disabled={!canNext}
           className="rx-transport-btn disabled:opacity-25"
-          aria-label="Next"
+          aria-label={t('playerNext', 'Next')}
         >
           <SkipForward className="w-4 h-4" />
         </button>
-        <button type="button" onClick={onStop} className="rx-transport-btn" aria-label="Stop">
+        <button type="button" onClick={onStop} className="rx-transport-btn" aria-label={t('playerStop', 'Stop')}>
           <Square className="w-3.5 h-3.5" fill="currentColor" />
         </button>
       </div>

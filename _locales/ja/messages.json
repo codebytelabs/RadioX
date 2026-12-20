@@ -1,0 +1,356 @@
+{
+  "extName": {
+    "message": "RadioX - インターネットラジオ・FMプレイヤー"
+  },
+  "extDescription": {
+    "message": "Chrome向け無料ネットラジオ。40,000局以上のライブ・FM放送を再生。バックグラウンド再生・EQ・スリープタイマー対応。RadioXは広告を追加しません。"
+  },
+  "extActionTitle": {
+    "message": "RadioX - ネットラジオ"
+  },
+  "cmdTogglePlay": {
+    "message": "ラジオを再生・一時停止"
+  },
+  "cmdStopPlayback": {
+    "message": "再生を停止"
+  },
+  "cmdSkipNext": {
+    "message": "次の放送局へ"
+  },
+  "cmdSkipPrev": {
+    "message": "前の放送局へ"
+  },
+  "headerTagline": {
+    "message": "世界のラジオを聴く"
+  },
+  "openSidePanel": {
+    "message": "サイドパネルで開く"
+  },
+  "searchPlaceholder": {
+    "message": "検索…"
+  },
+  "searchResultsCount": {
+    "message": "「$2」の検索結果: $1件"
+  },
+  "searchEmpty": {
+    "message": "「$1」に一致する結果はありません"
+  },
+  "tabHome": {
+    "message": "ホーム"
+  },
+  "tabBrowse": {
+    "message": "探す"
+  },
+  "tabSaved": {
+    "message": "保存"
+  },
+  "tabRecent": {
+    "message": "履歴"
+  },
+  "customSection": {
+    "message": "カスタム"
+  },
+  "featuredLabel": {
+    "message": "注目"
+  },
+  "worldTopTitle": {
+    "message": "世界の定番"
+  },
+  "worldTopSubtitle": {
+    "message": "各地域の代表的な放送局"
+  },
+  "worldTopEmpty": {
+    "message": "オフラインのため利用できません"
+  },
+  "popularNowTitle": {
+    "message": "今の人気局"
+  },
+  "popularNowSubtitle": {
+    "message": "ライブ視聴ランキング・重複局を除外"
+  },
+  "popularNowEmpty": {
+    "message": "ランキングを読み込み中…"
+  },
+  "trendingTitle": {
+    "message": "急上昇"
+  },
+  "trendingSubtitle": {
+    "message": "いま注目の放送局"
+  },
+  "collectionsTitle": {
+    "message": "コレクション"
+  },
+  "collectionsSubtitle": {
+    "message": "地域・ムード別"
+  },
+  "deepCutsTitle": {
+    "message": "厳選ピックアップ"
+  },
+  "deepCutsSubtitle": {
+    "message": "新しい発見がある隠れた名局"
+  },
+  "publicRadioTitle": {
+    "message": "公共ラジオ"
+  },
+  "publicRadioSubtitle": {
+    "message": "世界の公共放送局"
+  },
+  "newsTalkTitle": {
+    "message": "ニュース・トーク"
+  },
+  "newsTalkSubtitle": {
+    "message": "最新ニュースとトーク番組"
+  },
+  "seeAll": {
+    "message": "すべて見る"
+  },
+  "nothingHereYet": {
+    "message": "まだ何もありません"
+  },
+  "backLabel": {
+    "message": "戻る"
+  },
+  "browsePlaylists": {
+    "message": "プレイリスト"
+  },
+  "browseGenres": {
+    "message": "ジャンル"
+  },
+  "browseCountries": {
+    "message": "国・地域"
+  },
+  "browseLanguages": {
+    "message": "言語"
+  },
+  "continentAll": {
+    "message": "すべて"
+  },
+  "continentEu": {
+    "message": "欧州"
+  },
+  "continentNa": {
+    "message": "北米"
+  },
+  "continentSa": {
+    "message": "中南米"
+  },
+  "continentAs": {
+    "message": "アジア太平洋"
+  },
+  "continentAf": {
+    "message": "中東・アフリカ"
+  },
+  "favoritesEmptyTitle": {
+    "message": "お気に入りはまだありません"
+  },
+  "favoritesEmptyDesc": {
+    "message": "放送局のハートをタップして保存できます"
+  },
+  "recentStations": {
+    "message": "放送局"
+  },
+  "recentTracks": {
+    "message": "再生曲"
+  },
+  "recentEmptyTitle": {
+    "message": "最近の再生履歴はありません"
+  },
+  "recentEmptyDesc": {
+    "message": "聴いた放送局がここに表示されます"
+  },
+  "tracksCount": {
+    "message": "$1曲"
+  },
+  "tracksFreeLimit": {
+    "message": "無料上限"
+  },
+  "tracksClear": {
+    "message": "消去"
+  },
+  "tracksEmpty": {
+    "message": "曲情報を送信する放送局で履歴が表示されます"
+  },
+  "findSong": {
+    "message": "曲を検索"
+  },
+  "saveTrack": {
+    "message": "曲を保存"
+  },
+  "unsaveTrack": {
+    "message": "保存を解除"
+  },
+  "playerLive": {
+    "message": "LIVE"
+  },
+  "playerPlay": {
+    "message": "再生"
+  },
+  "playerPause": {
+    "message": "一時停止"
+  },
+  "playerStop": {
+    "message": "停止"
+  },
+  "playerPrevious": {
+    "message": "前へ"
+  },
+  "playerNext": {
+    "message": "次へ"
+  },
+  "playerMute": {
+    "message": "ミュート"
+  },
+  "playerUnmute": {
+    "message": "ミュート解除"
+  },
+  "playerFavorite": {
+    "message": "お気に入り"
+  },
+  "reviewTitle": {
+    "message": "RadioXはお気に入りですか？"
+  },
+  "reviewBody": {
+    "message": "よろしければChrome Web Storeでレビューをお願いします。"
+  },
+  "reviewCta": {
+    "message": "レビューを書く"
+  },
+  "dismissLabel": {
+    "message": "閉じる"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "settingsSleep": {
+    "message": "スリープ"
+  },
+  "settingsSleepOff": {
+    "message": "オフ"
+  },
+  "settingsSleepStopsAt": {
+    "message": "$1 停止"
+  },
+  "settingsLanguage": {
+    "message": "言語"
+  },
+  "settingsLanguageAuto": {
+    "message": "自動（ブラウザ）"
+  },
+  "settingsSupportTitle": {
+    "message": "RadioXを支援"
+  },
+  "settingsSupporterBadge": {
+    "message": "サポーター"
+  },
+  "settingsSupportDesc": {
+    "message": "ご支援はRadioXの無料維持に役立ちます（広告・解析は追加しません）。サポーターは最大200曲の履歴表示と書き出しが可能です。"
+  },
+  "settingsSupporterPlaceholder": {
+    "message": "サポーターコード"
+  },
+  "settingsUnlock": {
+    "message": "解除"
+  },
+  "settingsCodeUnlocked": {
+    "message": "解除しました。ご支援ありがとうございます！"
+  },
+  "settingsCodeInvalid": {
+    "message": "コードを確認できません"
+  },
+  "settingsExportCsv": {
+    "message": "再生履歴をCSV出力"
+  },
+  "recentSupportDesc": {
+    "message": "RadioXは広告を追加しません。任意のご支援で最大200曲の履歴とCSV出力を解放できます。"
+  },
+  "settingsFindSongDesc": {
+    "message": "曲のリンクアイコン（履歴 → 再生曲）またはプレイヤーの「曲を検索」で開きます。"
+  },
+  "settingsEqLabel": {
+    "message": "イコライザー"
+  },
+  "settingsEqDesc": {
+    "message": "5バンドEQで音質調整"
+  },
+  "eqFlat": {
+    "message": "フラット"
+  },
+  "eqBass": {
+    "message": "低音強調"
+  },
+  "eqTreble": {
+    "message": "高音強調"
+  },
+  "eqVocal": {
+    "message": "ボーカル"
+  },
+  "eqRock": {
+    "message": "ロック"
+  },
+  "eqElectronic": {
+    "message": "エレクトロ"
+  },
+  "eqAcoustic": {
+    "message": "アコースティック"
+  },
+  "settingsPrefsTitle": {
+    "message": "環境設定"
+  },
+  "settingsHdOnly": {
+    "message": "高音質のみ"
+  },
+  "settingsHdOnlyDesc": {
+    "message": "128 kbps以上"
+  },
+  "settingsNotifications": {
+    "message": "通知"
+  },
+  "settingsNotificationsDesc": {
+    "message": "放送開始時に通知"
+  },
+  "settingsCompact": {
+    "message": "コンパクト表示"
+  },
+  "settingsCompactDesc": {
+    "message": "1行のスリムプレイヤー"
+  },
+  "settingsCustomStation": {
+    "message": "カスタム放送局"
+  },
+  "settingsAddStreamUrl": {
+    "message": "ストリームURLを追加"
+  },
+  "settingsFavoritesBackup": {
+    "message": "お気に入りのバックアップ"
+  },
+  "settingsExport": {
+    "message": "書き出し"
+  },
+  "settingsImport": {
+    "message": "読み込み"
+  },
+  "settingsShortcutsHint": {
+    "message": "Space · 再生/停止 · ← → · 局切替"
+  },
+  "addStationTitle": {
+    "message": "カスタム放送局を追加"
+  },
+  "addStationDesc": {
+    "message": "ストリームまたはプレイリストURL（.m3u / .pls）を入力"
+  },
+  "addStationNamePlaceholder": {
+    "message": "放送局名"
+  },
+  "addStationUrlPlaceholder": {
+    "message": "ストリームURL (https://...)"
+  },
+  "addStationErrRequired": {
+    "message": "放送局名とURLを入力してください"
+  },
+  "addStationErrInvalidUrl": {
+    "message": "有効なURLを入力してください (https://...)"
+  },
+  "addStationSavePlay": {
+    "message": "保存して再生"
+  }
+}

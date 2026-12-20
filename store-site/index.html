@@ -3,90 +3,312 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>RadioX — Global Internet Radio for Chrome</title>
-  <meta name="description" content="Premium worldwide internet radio Chrome extension. Curated shelves, live charts, EQ, sleep timer, track log. Ad-free." />
+  <title>RadioX — Free Internet Radio Player for Chrome</title>
+  <meta name="description" content="Free internet radio Chrome extension. 40,000+ live online and FM stations worldwide. Background playback, Side Panel, 5-band EQ, 15–120 min sleep timer. RadioX adds no ads, no account." />
+  <meta name="keywords" content="internet radio, online radio, live radio, radio player, chrome extension, FM radio, SomaFM, background radio, side panel" />
+  <link rel="canonical" href="https://radiox-chrome.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RadioX — Internet Radio Player &amp; FM for Chrome" />
+  <meta property="og:description" content="40,000+ live stations. Toolbar or Side Panel. 5-band EQ &amp; 15s sleep fade-out. RadioX adds no ads." />
+  <meta property="og:url" content="https://radiox-chrome.vercel.app/" />
+  <meta property="og:image" content="https://radiox-chrome.vercel.app/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://radiox-chrome.vercel.app/hero.jpg" />
+  <meta name="twitter:site" content="@codebytelabs" />
   <link rel="icon" href="/icon128.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "RadioX",
+    "softwareVersion": "2.8.0",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Chrome",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Free internet radio player Chrome extension with background playback, Side Panel, Omnibox search, 5-band EQ, and 15–120 min sleep timer.",
+    "url": "https://radiox-chrome.vercel.app/",
+    "downloadUrl": "https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn"
+  }
+  </script>
   <style>
     :root {
-      --bg: #070b0e;
-      --panel: #12181f;
-      --text: #e8f0f4;
-      --muted: #94a3b8;
-      --teal: #14b8a6;
-      --teal-soft: #99f6e4;
+      --bg: #0a0a0b;
+      --surface: #161618;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #f4f4f5;
+      --muted: #b4b4bc;
+      --accent: #2dd4bf;
+      --accent-hover: #5eead4;
+      --accent-ink: #042f2e;
     }
     * { box-sizing: border-box; }
-    body {
+    html, body {
       margin: 0;
-      font-family: "Segoe UI", system-ui, sans-serif;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+    body {
+      font-family: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
       background:
-        radial-gradient(900px 500px at 80% -10%, #0f3d3a 0%, transparent 60%),
+        radial-gradient(1100px 580px at 50% -8%, rgba(45, 212, 191, 0.14) 0%, transparent 62%),
         var(--bg);
       color: var(--text);
       min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
     }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 64px 24px 96px;
-    }
-    .brand {
+    main { width: 100%; max-width: 1040px; margin: 0 auto; padding: 48px 20px 88px; }
+    .nav {
       display: flex;
       align-items: center;
-      gap: 14px;
-      margin-bottom: 28px;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 44px;
     }
-    .brand img { width: 56px; height: 56px; border-radius: 14px; }
-    h1 { font-size: 2.4rem; margin: 0 0 12px; letter-spacing: -0.03em; }
-    .tag { color: var(--teal-soft); font-size: 1.1rem; margin: 0 0 28px; }
-    p { color: var(--muted); line-height: 1.6; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 42px; height: 42px; border-radius: 11px; }
+    .brand strong { font-size: 1.15rem; letter-spacing: -0.02em; display: block; }
+    .brand span { color: var(--muted); font-size: 0.85rem; }
+    .hero-copy { text-align: center; max-width: 780px; margin: 0 auto 30px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(45, 212, 191, 0.12);
+      border: 1px solid rgba(45, 212, 191, 0.34);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 8.2vw, 3.6rem);
+      line-height: 1.07;
+      letter-spacing: -0.035em;
+      margin: 0 0 14px;
+      overflow-wrap: anywhere;
+    }
+    h1 .accent { color: var(--accent); }
+    .tag {
+      color: var(--muted);
+      font-size: clamp(0.98rem, 3.8vw, 1.12rem);
+      line-height: 1.5;
+      margin: 0 auto 24px;
+      max-width: 640px;
+    }
     .cta {
       display: inline-flex;
       gap: 12px;
       flex-wrap: wrap;
-      margin: 28px 0 40px;
+      justify-content: center;
+      max-width: 100%;
     }
     a.btn {
-      display: inline-block;
-      padding: 12px 18px;
+      display: inline-flex;
+      align-items: center;
+      padding: 13px 22px;
       border-radius: 999px;
       text-decoration: none;
       font-weight: 600;
+      font-size: 0.96rem;
+      transition: transform 0.15s ease, background 0.15s ease;
     }
-    a.primary { background: var(--teal); color: #042f2e; }
-    a.ghost { border: 1px solid #334155; color: var(--text); }
-    ul { color: var(--muted); line-height: 1.8; padding-left: 1.2rem; }
-    footer { margin-top: 48px; color: #64748b; font-size: 0.9rem; }
-    footer a { color: var(--teal-soft); }
+    a.btn:hover { transform: translateY(-1px); }
+    a.primary { background: var(--accent); color: var(--accent-ink); }
+    a.primary:hover { background: var(--accent-hover); }
+    a.ghost { border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+    a.ghost:hover { border-color: rgba(45, 212, 191, 0.45); }
+    .hero-video-wrap {
+      position: relative;
+      margin: 34px auto 14px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #0e0e10;
+      border: 1px solid rgba(45, 212, 191, 0.30);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.78), 0 0 60px rgba(45, 212, 191, 0.12);
+    }
+    .hero-video-wrap video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #0a0a0b;
+    }
+    .video-hint {
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 52px;
+    }
+    .sound-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      text-decoration: underline;
+      padding: 0 4px;
+    }
+    h2 { font-size: 1.4rem; letter-spacing: -0.02em; margin: 48px 0 18px; }
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+    .shots-grid img {
+      width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      display: block;
+      background: var(--surface);
+    }
+    .shots-grid .shot-wide { grid-column: 1 / -1; }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 24px 0 40px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .feature-card h3 { font-size: 1rem; margin: 0 0 6px; color: var(--text); }
+    .feature-card p { font-size: 0.9rem; line-height: 1.5; color: var(--muted); margin: 0; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      color: var(--muted);
+      margin: 10px 0;
+    }
+    summary { cursor: pointer; color: var(--text); font-weight: 600; }
+    details p { margin: 10px 0 0; line-height: 1.55; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 760px) {
+      .shots-grid, .features-grid { grid-template-columns: minmax(0, 1fr); }
+      .nav { flex-direction: column; align-items: flex-start; }
+      .hero-video-wrap { max-width: 100%; }
+      .shots-grid img { max-width: 100%; height: auto; }
+      .hero-copy { width: 100%; }
+      .video-hint { padding: 0 8px; }
+    }
   </style>
 </head>
 <body>
   <main>
-    <div class="brand">
-      <img src="/icon128.png" alt="RadioX" />
-      <div>
-        <strong>RadioX</strong><br />
-        <span style="color:var(--muted);font-size:0.9rem">by Codebyte Labs</span>
+    <nav class="nav">
+      <div class="brand">
+        <img src="/icon128.png" alt="RadioX internet radio Chrome extension" />
+        <div>
+          <strong>RadioX</strong>
+          <span>by Codebyte Labs · v2.8.0</span>
+        </div>
       </div>
+      <a class="btn primary" href="https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn?utm_source=landing_page&utm_medium=nav&utm_campaign=store_site">Add to Chrome — Free</a>
+    </nav>
+
+    <section class="hero-copy">
+      <div class="eyebrow">Chrome Extension · v2.8.0</div>
+      <h1>Internet radio.<br /><span class="accent">Toolbar or Side Panel.</span></h1>
+      <p class="tag">40,000+ live online &amp; FM stations worldwide in 10 native languages. Omnibox search (<code>rx jazz</code>), 5-band EQ, 15–120 min sleep timer with 15s fade-out. RadioX adds no ads.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn?utm_source=landing_page&utm_medium=hero&utm_campaign=store_site">Add to Chrome — Free</a>
+        <a class="btn ghost" href="https://buymeacoffee.com/codebytelabs">Support on Buy Me a Coffee</a>
+      </div>
+    </section>
+
+    <div class="hero-video-wrap">
+      <video id="hero-video" autoplay muted loop playsinline controls preload="metadata" poster="/hero.jpg">
+        <source src="/hero.mp4" type="video/mp4" />
+        <img src="/hero.jpg" alt="RadioX 2.8.0 demo preview" />
+      </video>
     </div>
-    <h1>Worldwide radio.<br />Zero ads.</h1>
-    <p class="tag">Premium internet radio for Chrome — curated shelves, live charts, EQ, sleep timer, and a now-playing track log.</p>
-    <div class="cta">
-      <a class="btn primary" id="store-link" href="https://chromewebstore.google.com/detail/radiox-global-internet-radio/hjdegkfegpcmoaneeoccncofofjegmpn">Chrome Web Store (pending review)</a>
-      <a class="btn ghost" href="https://buymeacoffee.com/codebytelabs">Support on Buy Me a Coffee</a>
-      <a class="btn ghost" href="https://ko-fi.com/codebytelabs">Support on Ko-fi</a>
+    <p class="video-hint">
+      22-second product preview (autoplay muted) ·
+      <button type="button" id="sound-toggle" class="sound-btn">Unmute audio</button>
+    </p>
+
+    <section class="features-grid">
+      <div class="feature-card">
+        <h3>Background MV3 Audio</h3>
+        <p>Close the popup or switch tabs — audio stays alive with zero open tab clutter. Stops cleanly when paused.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Side Panel &amp; Omnibox</h3>
+        <p>Dock RadioX beside your reading tabs with live cross-view sync, or type <code>rx jazz</code> right in Chrome's address bar.</p>
+      </div>
+      <div class="feature-card">
+        <h3>5-Band EQ &amp; 15s Fade</h3>
+        <p>7 built-in presets (Flat, Bass Boost, Treble, Vocal, Rock, Electronic, Acoustic) plus a 15–120 min sleep timer.</p>
+      </div>
+    </section>
+
+    <h2>Screenshots</h2>
+    <div class="shots-grid">
+      <img class="shot-wide" src="/shots/01-home.jpg" alt="RadioX home view with 40,000+ live stations" loading="lazy" />
+      <img src="/shots/02-sidepanel.jpg" alt="RadioX Side Panel mode with Trending charts" loading="lazy" />
+      <img src="/shots/03-eq.jpg" alt="RadioX 5-band equalizer and 15-second sleep fade" loading="lazy" />
+      <img src="/shots/04-global.jpg" alt="RadioX browsing 200+ countries and languages" loading="lazy" />
+      <img src="/shots/05-tracks.jpg" alt="RadioX now-playing track log and Find Song" loading="lazy" />
     </div>
-    <ul>
-      <li>Thousands of stations via Radio Browser</li>
-      <li>Background playback that keeps going while you browse</li>
-      <li>Favorites, recent, featured shelves, trending</li>
-      <li>Optional tip unlocks unlimited track log + CSV export</li>
-      <li>No ads. No analytics trackers.</li>
-    </ul>
+
+    <h2>FAQ</h2>
+    <details>
+      <summary>Is RadioX free?</summary>
+      <p>Yes. Core listening, Side Panel, Omnibox search, favorites, 5-band EQ, and the 15–120 min sleep timer are free. Optional tips unlock viewing and exporting up to 200 recent tracks as CSV (free shows the latest 50).</p>
+    </details>
+    <details>
+      <summary>Does RadioX inject ads?</summary>
+      <p>RadioX adds no ads, no analytics trackers, and requires no account. Broadcaster streams themselves may include their own radio ads.</p>
+    </details>
+    <details>
+      <summary>Does radio keep playing in the background?</summary>
+      <p>Yes. Manifest V3 offscreen audio keeps playing after you close the popup or Side Panel. Pausing stops active stream and metadata requests.</p>
+    </details>
+    <details>
+      <summary>Why do some stations show song titles and others don't?</summary>
+      <p>Track titles appear in the player and track log whenever the broadcaster stream provides usable ICY metadata.</p>
+    </details>
+
     <footer>
-      <a href="/privacy.html">Privacy Policy</a> ·
-      <a href="https://x.com/codebytelabs">@codebytelabs</a>
+      <span>© Codebyte Labs</span>
+      <span>
+        <a href="/privacy.html">Privacy Policy</a> ·
+        <a href="/feedback.html">Feedback</a> ·
+        <a href="https://x.com/codebytelabs">@codebytelabs</a> ·
+        <a href="https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn">Chrome Web Store</a>
+      </span>
     </footer>
   </main>
+  <script>
+    const video = document.getElementById('hero-video');
+    const btn = document.getElementById('sound-toggle');
+    if (video && btn) {
+      btn.addEventListener('click', () => {
+        video.muted = !video.muted;
+        btn.textContent = video.muted ? 'Unmute audio' : 'Mute audio';
+        if (!video.muted && video.paused) video.play().catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>

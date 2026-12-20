@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://radiox-chrome.vercel.app/sitemap.xml
