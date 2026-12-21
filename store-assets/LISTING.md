@@ -26,54 +26,43 @@ Free internet radio player for Chrome. 40,000+ live online & FM stations. Backgr
 
 ---
 
-## 3. Full Store Description (Paste into Chrome Web Store Listing)
+## 3. Full Store Description (Policy-Safe — Paste into Chrome Web Store Listing)
 
 ```markdown
-RadioX is a free, modern internet radio player for Google Chrome — stream 40,000+ live online radio and FM stations worldwide directly from your browser toolbar.
+RadioX is a free internet radio player for Google Chrome. Stream over 40,000 live online and FM radio stations worldwide from your browser toolbar or Chrome Side Panel.
 
-No accounts. No subscription fees. RadioX adds no ads (broadcaster streams may include their own ads). Just worldwide music, news, and ambient audio with seamless background playback.
+No account or subscription is required, and RadioX adds no ads or analytics trackers (individual broadcaster streams may still include their own on-air ads).
 
-🎧 CONTINUOUS BACKGROUND PLAYBACK (MANIFEST V3)
-Unlike other extensions that require you to keep a tab open or stop playing when you click away, RadioX is built on Chrome's native Manifest V3 offscreen audio engine:
-• Click any station, close the popup, and keep browsing — your audio stays on.
-• Ultra-low memory and CPU footprint — zero browser lag.
-• Full keyboard media key support: Play, pause, or skip stations using your keyboard's standard media buttons.
+KEY FEATURES
 
-🌍 40,000+ STATIONS & CURATED NETWORKS
-Powered by community-driven Radio Browser and hand-curated feeds:
-• Curated Shelves: SomaFM (Groove Salad, Drone Zone), BBC World Service, KEXP 90.3, NTS Live, FIP Paris, Worldwide FM.
-• World Top & Trending Charts: Real-time popular stations updated dynamically across 200+ countries.
-• Deep Catalog by Genre: Lo-fi hip hop, jazz, ambient, synthwave, classical, electronic, indie rock, classic rock, talk, and world news.
-• Browse by Country & Language: Explore local FM stations across the United States, United Kingdom, Japan, Germany, France, Canada, Australia, and 190+ more nations.
+Background Playback
+• Built on Chrome's Manifest V3 offscreen audio engine so your station keeps playing after you close the popup or switch tabs.
+• Pausing or stopping playback immediately ends active stream and metadata connections.
+• Supports your keyboard's standard media keys for play, pause, stop, and next or previous station.
 
-🎛️ 5-BAND EQUALIZER & SLEEP TIMER
-Shape your listening experience with built-in audio controls:
-• 7 EQ Presets: Flat, Bass Boost, Treble, Vocal, Rock, Electronic, and Acoustic.
-• Custom 5-Band Equalizer: Fine-tune lows, mids, and highs for headphones or external speakers.
-• Side Panel Mode: Dock RadioX beside your browsing tabs with one click — playback stays live whether popup or panel is open.
-• Sleep Timer: Set a 15–120 min sleep timer with a smooth 15-second fade-out to stop playback automatically.
+Side Panel & Address Bar Search
+• Open RadioX in Chrome's Side Panel with one click to keep your player docked beside your browsing tabs, synced live with the toolbar popup.
+• Type "rx" followed by a station name in Chrome's address bar to search and start playback directly.
 
-🎵 REAL-TIME NOW-PLAYING & SONG FINDER
-• Live Track Log: Song titles appear when a station supplies usable metadata (free shows the latest 50; supporters can view and export up to 200 recent tracks).
-• 1-Click Song Finder: Look up tracks on YouTube, Spotify, Apple Music, or SoundCloud.
-• Local Favorites: Star your go-to stations and tracks — stored locally on your machine.
+Global Station Discovery
+• Powered by the community-maintained Radio Browser directory plus curated editorial shelves for public radio, music, and news.
+• Browse live streams by region, country, language, or genre, and filter for higher-bitrate streams in Settings.
+• Add your own direct stream or playlist URLs (.m3u / .pls) and back up favorites as JSON.
 
-🔒 PRIVACY & NO-EXTENSION-ADS COMMITMENT
-• RadioX Adds No Ads: No banner ads, popup ads, or injected audio commercials (individual broadcasters may run their own ads).
-• No Analytics or User Tracking: Your listening habits remain local on your device.
-• No Account Required: Install and listen right away.
+5-Band Equalizer & Sleep Timer
+• Fine-tune playback with a 5-band custom equalizer and 7 built-in audio presets.
+• Arm a 15 to 120 minute sleep timer with a smooth 15-second fade-out that leaves your saved volume intact.
 
-⌨️ KEYBOARD SHORTCUTS
-• MediaPlayPause: Toggle playback anywhere in Chrome
-• MediaNextTrack: Skip to next station
-• MediaPrevTrack: Skip to previous station
-• Omnibox Search: Type "rx" in your Chrome address bar followed by any station name (e.g., "rx jazz") for instant playback!
+Now-Playing Track Log & 10 Languages
+• Displays song titles whenever a broadcaster sends usable metadata, with one-click lookup in your chosen music search provider.
+• Free listeners see the latest 50 recent tracks; optional supporters can view and export up to 200 recent tracks as CSV.
+• Available in 10 built-in languages with automatic browser language detection and a live language switcher in Settings.
 
----
-Homepage & Support: https://radiox-chrome.vercel.app
-Privacy Policy: https://radiox-chrome.vercel.app/privacy.html
-Publisher: Codebyte Labs
-Single Purpose: Stream internet radio broadcasts inside Google Chrome.
+PRIVACY & SUPPORT
+• Favorites, settings, and track history stay locally in your browser storage.
+• Homepage: https://radiox-chrome.vercel.app
+• Privacy Policy: https://radiox-chrome.vercel.app/privacy.html
+• Publisher: Codebyte Labs
 ```
 
 ---
