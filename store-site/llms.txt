@@ -1,0 +1,37 @@
+# RadioX
+
+> Free internet radio player Chrome extension by Codebyte Labs. Play 40,000+ live online and FM stations worldwide from the toolbar popup or Side Panel, with Manifest V3 background playback, 5-band EQ, sleep timer, zero ads, zero analytics trackers, and no account required.
+
+## Product Overview
+
+- **Name:** RadioX (v2.8.0)
+- **Type:** Chrome Extension (Manifest V3)
+- **Publisher:** Codebyte Labs (https://codebytelabs.com)
+- **Price:** Free (optional honor-system tip unlocks viewing/exporting up to 200 recent tracks as CSV; free tier shows the latest 50)
+- **Station Directory:** 40,000+ live online and FM stations across 200+ countries via Radio Browser API (`*.radio-browser.info`)
+- **Languages:** 10 native languages
+
+## Key Features
+
+- **Background MV3 Audio:** Offscreen document audio keeps playing after closing the popup or Side Panel with no open tab clutter. Pausing stops active stream and metadata requests.
+- **Side Panel & Cross-View Sync:** Dock RadioX beside browsing tabs with live playback sync between popup and Side Panel.
+- **Omnibox Search:** Type `rx` followed by a genre or station name (e.g., `rx jazz`) directly in Chrome's address bar.
+- **5-Band Equalizer:** 7 built-in presets (Flat, Bass Boost, Treble, Vocal, Rock, Electronic, Acoustic).
+- **Sleep Timer:** 15–120 minute sleep timer with a 15-second fade-out.
+- **Track Log & ICY Metadata:** Displays song titles when provided by broadcaster streams, with optional local track log history and CSV export.
+
+## Privacy
+
+- Zero ads added by RadioX (individual broadcasters may carry their own radio ads).
+- Zero analytics SDKs, tracking pixels, or user accounts.
+- Favorites, playback preferences, and optional track log stay locally on the device via Chrome storage APIs.
+
+## Official Links
+
+- [Website](https://radiox.codebytelabs.com/)
+- [Chrome Web Store](https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn)
+- [GitHub Repository](https://github.com/codebytelabs/RadioX)
+- [Codebyte Labs](https://codebytelabs.com)
+- [Privacy Policy](https://radiox.codebytelabs.com/privacy.html)
+- [Feedback & Help](https://radiox.codebytelabs.com/feedback.html)
+- [X (@codebytelabs)](https://x.com/codebytelabs)

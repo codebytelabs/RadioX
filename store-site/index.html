@@ -6,28 +6,79 @@
   <title>RadioX — Free Internet Radio Player for Chrome</title>
   <meta name="description" content="Free internet radio Chrome extension. 40,000+ live online and FM stations worldwide. Background playback, Side Panel, 5-band EQ, 15–120 min sleep timer. RadioX adds no ads, no account." />
   <meta name="keywords" content="internet radio, online radio, live radio, radio player, chrome extension, FM radio, SomaFM, background radio, side panel" />
-  <link rel="canonical" href="https://radiox-chrome.vercel.app/" />
+  <link rel="canonical" href="https://radiox.codebytelabs.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="RadioX — Internet Radio Player &amp; FM for Chrome" />
   <meta property="og:description" content="40,000+ live stations. Toolbar or Side Panel. 5-band EQ &amp; 15s sleep fade-out. RadioX adds no ads." />
-  <meta property="og:url" content="https://radiox-chrome.vercel.app/" />
-  <meta property="og:image" content="https://radiox-chrome.vercel.app/hero.jpg" />
+  <meta property="og:url" content="https://radiox.codebytelabs.com/" />
+  <meta property="og:image" content="https://radiox.codebytelabs.com/hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://radiox-chrome.vercel.app/hero.jpg" />
+  <meta name="twitter:image" content="https://radiox.codebytelabs.com/hero.jpg" />
   <meta name="twitter:site" content="@codebytelabs" />
   <link rel="icon" href="/icon128.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "RadioX",
-    "softwareVersion": "2.8.0",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Chrome",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "description": "Free internet radio player Chrome extension with background playback, Side Panel, Omnibox search, 5-band EQ, and 15–120 min sleep timer.",
-    "url": "https://radiox-chrome.vercel.app/",
-    "downloadUrl": "https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://codebytelabs.com/#organization",
+        "name": "Codebyte Labs",
+        "url": "https://codebytelabs.com",
+        "email": "codebyte.devs@gmail.com",
+        "sameAs": [
+          "https://x.com/codebytelabs"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://radiox.codebytelabs.com/#website",
+        "url": "https://radiox.codebytelabs.com/",
+        "name": "RadioX",
+        "description": "Free internet radio player Chrome extension with 40,000+ live stations, background playback, Side Panel, 5-band EQ, and zero ads or trackers.",
+        "publisher": {
+          "@id": "https://codebytelabs.com/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://radiox.codebytelabs.com/#software",
+        "name": "RadioX",
+        "softwareVersion": "2.8.0",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "Chrome Extension",
+        "operatingSystem": "Chrome",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free internet radio player Chrome extension with 40,000+ live online and FM stations worldwide. Features Manifest V3 background playback, Side Panel, Omnibox search (rx), 5-band EQ, 15–120 min sleep timer with 15s fade-out, zero ads, zero analytics trackers, and no account required.",
+        "featureList": [
+          "40,000+ live online and FM stations worldwide across 200+ countries",
+          "10 native languages",
+          "Manifest V3 background offscreen audio playback",
+          "Side Panel mode with live cross-view sync",
+          "Omnibox search (rx keyword)",
+          "5-band equalizer with 7 built-in presets",
+          "15–120 minute sleep timer with 15-second fade-out",
+          "Zero ads, zero analytics trackers, no account required"
+        ],
+        "url": "https://radiox.codebytelabs.com/",
+        "image": "https://radiox.codebytelabs.com/hero.jpg",
+        "screenshot": "https://radiox.codebytelabs.com/shots/01-home.jpg",
+        "downloadUrl": "https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn",
+        "installUrl": "https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn",
+        "publisher": {
+          "@id": "https://codebytelabs.com/#organization"
+        },
+        "sameAs": [
+          "https://chromewebstore.google.com/detail/radiox-internet-radio-pla/hjdegkfegpcmoaneeoccncofofjegmpn",
+          "https://github.com/codebytelabs/RadioX"
+        ]
+      }
+    ]
   }
   </script>
   <style>
